@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Pin-Gas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-inicio" data-page="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Pin-Gas</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-secondary" href="productos.html">Pedir gas <span class="cart-count" id="cart-count" hidden>0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <section class="slider" id="hero-slider" aria-roledescription="carrusel" aria-label="Presentación de Pin-Gas">
+      <div class="slider-track" aria-live="polite">
+        <article class="slide" aria-hidden="false">
+          <div class="container slide-inner">
+            <h1>Gas a domicilio en Lima, Arequipa y Trujillo.</h1>
+            <p>Pin-Gas lleva cilindros y recargas a zonas habilitadas, con confirmación de nuestra central.</p>
+            <a class="btn btn-light" href="#contactos">Contactar</a>
+          </div>
+        </article>
+        <article class="slide" aria-hidden="true">
+          <div class="container slide-inner">
+            <h2>Cilindros de 10 kg, 15 kg y 45 kg con entrega programada.</h2>
+            <p>Elige el formato que necesita tu hogar o negocio y coordina el horario con nosotros.</p>
+            <a class="btn btn-light" href="#contactos">Contactar</a>
+          </div>
+        </article>
+        <article class="slide" aria-hidden="true">
+          <div class="container slide-inner">
+            <h2>Pide hoy y recibe confirmación de nuestra central.</h2>
+            <p>Arma tu pedido, completa tus datos y espera el código de confirmación.</p>
+            <a class="btn btn-light" href="#contactos">Contactar</a>
+          </div>
+        </article>
+      </div>
+      <div class="slider-controls">
+        <button class="slider-btn" type="button" data-slider-prev aria-label="Diapositiva anterior">‹</button>
+        <div class="slider-dots"></div>
+        <button class="slider-btn" type="button" data-slider-next aria-label="Diapositiva siguiente">›</button>
+      </div>
+    </section>
+
+    <section class="section" id="productos">
+      <div class="container">
+        <div class="section-head">
+          <h2>Productos y servicios</h2>
+          <p>Cilindros, recargas e instalación para el hogar y el comercio.</p>
+        </div>
+        <div class="grid-cards cols-3" id="home-productos"></div>
+        <div class="home-actions">
+          <a class="btn btn-primary" href="productos.html">Ver catálogo completo</a>
+          <a class="btn btn-secondary" href="cobertura.html">Consultar cobertura</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pasos">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pasos para pedir gas</h2>
+          <p>Cuatro pasos simples, de la elección del producto a la llamada de central.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="card step-card">
+            <span class="step-number">1</span>
+            <h3>Elegir producto</h3>
+            <p>Revisa cilindros, recargas o servicios y arma tu pedido.</p>
+          </article>
+          <article class="card step-card">
+            <span class="step-number">2</span>
+            <h3>Confirmar cobertura</h3>
+            <p>Verifica que Pin-Gas llegue a tu distrito en Lima, Arequipa o Trujillo.</p>
+          </article>
+          <article class="card step-card">
+            <span class="step-number">3</span>
+            <h3>Completar pedido</h3>
+            <p>Indica tus datos de contacto, dirección y horario preferido.</p>
+          </article>
+          <article class="card step-card">
+            <span class="step-number">4</span>
+            <h3>Recibir confirmación</h3>
+            <p>Obtienes un código de pedido y la central te llama para coordinar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="resenas">
+      <div class="container">
+        <div class="section-head">
+          <h2>Lo que dicen nuestros clientes</h2>
+          <p>Opiniones de hogares y negocios en las tres ciudades.</p>
+        </div>
+        <div class="reviews-grid" id="home-resenas"></div>
+      </div>
+    </section>
+
+    <section class="section section-premium" id="contactos">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contactos</h2>
+          <p>Llama a la central de tu ciudad o escríbenos al correo de pedidos.</p>
+        </div>
+        <div class="contacts-grid" id="home-contactos"></div>
+        <div class="contact-meta" id="home-contacto-meta"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Pin-Gas. Gas seguro, a tiempo.</strong>
+        <p class="small">Distribución de gas doméstico e industrial.</p>
+      </div>
+      <div>
+        <strong>Páginas</strong>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Centrales</strong>
+        <ul class="footer-phones" id="footer-centrales"></ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      Sitio demostrativo. Datos ficticios. © <span data-year>2026</span> Pin-Gas.
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-titulo" aria-describedby="cookie-texto" hidden>
+    <p id="cookie-titulo"><strong>Uso de cookies</strong></p>
+    <p id="cookie-texto">Usamos almacenamiento local para recordar tu decisión y el carrito. No cargamos cookies de terceros.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookie-aceptar" type="button">Aceptar</button>
+      <button class="btn btn-secondary" id="cookie-rechazar" type="button">Rechazar</button>
+    </div>
+  </div>
+
+  <script src="js/data/productos.js"></script>
+  <script src="js/data/resenas.js"></script>
+  <script src="js/data/contactos.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

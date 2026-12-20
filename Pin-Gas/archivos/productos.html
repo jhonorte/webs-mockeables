@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos | Pin-Gas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-productos" data-page="productos">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Pin-Gas</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-secondary" href="productos.html">Pedir gas <span class="cart-count" id="cart-count" hidden>0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Productos</h1>
+          <p>Elige cilindros, recargas y servicios. El pago se acuerda con la central.</p>
+        </div>
+
+        <div class="product-filters" role="group" aria-label="Tipos de producto">
+          <button class="btn btn-primary filter-btn" type="button" data-tipo="todos" aria-pressed="true">Todos</button>
+          <button class="btn btn-ghost-dark filter-btn" type="button" data-tipo="cilindro" aria-pressed="false">Cilindros</button>
+          <button class="btn btn-ghost-dark filter-btn" type="button" data-tipo="recarga" aria-pressed="false">Recargas</button>
+          <button class="btn btn-ghost-dark filter-btn" type="button" data-tipo="servicio" aria-pressed="false">Servicios</button>
+        </div>
+
+        <div class="shop-layout">
+          <div class="grid-cards" id="catalogo"></div>
+
+          <aside class="cart-panel card" id="carrito" aria-labelledby="carrito-titulo">
+            <h2 id="carrito-titulo">Carrito</h2>
+            <div id="carrito-items"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pedido">
+      <div class="container">
+        <div class="section-head">
+          <h2>Formulario de pedido</h2>
+          <p>Completa tus datos. La central te llamará para confirmar el pago y la entrega.</p>
+        </div>
+
+        <div id="pedido-confirmacion" hidden></div>
+
+        <form class="card order-form" id="pedido-form" novalidate>
+          <div class="status-message status-error" id="pedido-errores" hidden></div>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="pedido-nombre">Nombre</label>
+              <input id="pedido-nombre" name="nombre" type="text" autocomplete="name">
+              <p class="field-error" id="error-nombre" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pedido-telefono">Teléfono</label>
+              <input id="pedido-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="9 dígitos o teléfono local">
+              <p class="field-error" id="error-telefono" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pedido-ciudad">Ciudad</label>
+              <select id="pedido-ciudad" name="ciudad">
+                <option value="">Selecciona una ciudad</option>
+                <option value="Lima">Lima</option>
+                <option value="Arequipa">Arequipa</option>
+                <option value="Trujillo">Trujillo</option>
+              </select>
+              <p class="field-error" id="error-ciudad" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pedido-distrito">Distrito</label>
+              <select id="pedido-distrito" name="distrito">
+                <option value="">Selecciona un distrito</option>
+              </select>
+              <p class="field-error" id="error-distrito" hidden></p>
+            </div>
+            <div class="field field-span">
+              <label for="pedido-direccion">Dirección</label>
+              <input id="pedido-direccion" name="direccion" type="text" autocomplete="street-address">
+              <p class="field-error" id="error-direccion" hidden></p>
+            </div>
+            <div class="field">
+              <label for="pedido-referencia">Referencia</label>
+              <input id="pedido-referencia" name="referencia" type="text">
+            </div>
+            <div class="field">
+              <label for="pedido-horario">Horario preferido</label>
+              <select id="pedido-horario" name="horario">
+                <option value="">Selecciona un horario</option>
+                <option value="Mañana 7:00-12:00">Mañana 7:00-12:00</option>
+                <option value="Tarde 12:00-17:00">Tarde 12:00-17:00</option>
+                <option value="Noche 17:00-20:00">Noche 17:00-20:00</option>
+              </select>
+              <p class="field-error" id="error-horario" hidden></p>
+            </div>
+            <div class="field field-span">
+              <label for="pedido-notas">Notas</label>
+              <textarea id="pedido-notas" name="notas" rows="3"></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Confirmar pedido</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="centrales-pedido">
+      <div class="container">
+        <div class="section-head">
+          <h2>Números de central</h2>
+          <p>Estas centrales atienden aunque el carrito esté vacío.</p>
+        </div>
+        <div class="contacts-grid" id="productos-centrales"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Pin-Gas. Gas seguro, a tiempo.</strong>
+        <p class="small">Distribución de gas doméstico e industrial.</p>
+      </div>
+      <div>
+        <strong>Páginas</strong>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Centrales</strong>
+        <ul class="footer-phones" id="footer-centrales"></ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      Sitio demostrativo. Datos ficticios. © <span data-year>2026</span> Pin-Gas.
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-titulo" aria-describedby="cookie-texto" hidden>
+    <p id="cookie-titulo"><strong>Uso de cookies</strong></p>
+    <p id="cookie-texto">Usamos almacenamiento local para recordar tu decisión y el carrito. No cargamos cookies de terceros.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookie-aceptar" type="button">Aceptar</button>
+      <button class="btn btn-secondary" id="cookie-rechazar" type="button">Rechazar</button>
+    </div>
+  </div>
+
+  <script src="js/data/productos.js"></script>
+  <script src="js/data/cobertura.js"></script>
+  <script src="js/data/contactos.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/order.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

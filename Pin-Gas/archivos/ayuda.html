@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayuda | Pin-Gas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-ayuda" data-page="ayuda">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Pin-Gas</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-secondary" href="productos.html">Pedir gas <span class="cart-count" id="cart-count" hidden>0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <section class="section section-premium">
+      <div class="container">
+        <div class="section-head">
+          <h1>Ayuda</h1>
+          <p>Beneficios premium, métodos de pago y preguntas frecuentes.</p>
+        </div>
+        <h2>Beneficios premium</h2>
+        <div class="grid-cards cols-4 help-block" id="ayuda-beneficios"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Pagos</h2>
+          <p>El cobro lo confirma la central. Este sitio no procesa pagos reales.</p>
+        </div>
+        <div class="grid-cards cols-4" id="ayuda-pagos"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+          <p>Abre una pregunta a la vez. También puedes usar el teclado.</p>
+        </div>
+        <div class="faq-list" id="ayuda-faq"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Pin-Gas. Gas seguro, a tiempo.</strong>
+        <p class="small">Distribución de gas doméstico e industrial.</p>
+      </div>
+      <div>
+        <strong>Páginas</strong>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Centrales</strong>
+        <ul class="footer-phones" id="footer-centrales"></ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      Sitio demostrativo. Datos ficticios. © <span data-year>2026</span> Pin-Gas.
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-titulo" aria-describedby="cookie-texto" hidden>
+    <p id="cookie-titulo"><strong>Uso de cookies</strong></p>
+    <p id="cookie-texto">Usamos almacenamiento local para recordar tu decisión y el carrito. No cargamos cookies de terceros.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookie-aceptar" type="button">Aceptar</button>
+      <button class="btn btn-secondary" id="cookie-rechazar" type="button">Rechazar</button>
+    </div>
+  </div>
+
+  <script src="js/data/beneficios.js"></script>
+  <script src="js/data/pagos.js"></script>
+  <script src="js/data/faq.js"></script>
+  <script src="js/data/contactos.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

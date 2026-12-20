@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cobertura | Pin-Gas</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body class="page-cobertura" data-page="cobertura">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Pin-Gas</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+      <nav class="site-nav" id="site-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-secondary" href="productos.html">Pedir gas <span class="cart-count" id="cart-count" hidden>0</span></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" class="site-main">
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h1>Cobertura</h1>
+          <p>Consulta si Pin-Gas llega a tu zona en Lima, Arequipa o Trujillo. Puedes buscar por distrito, local o código, por ejemplo LIM-MIR.</p>
+        </div>
+
+        <form class="coverage-form card" id="coverage-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="coverage-texto">Distrito, local o código</label>
+              <input id="coverage-texto" name="texto" type="search" autocomplete="off" placeholder="Ej. Miraflores o AQP-CAY">
+            </div>
+            <div class="field">
+              <label for="coverage-ciudad">Ciudad</label>
+              <select id="coverage-ciudad" name="ciudad">
+                <option value="">Todas</option>
+                <option value="Lima">Lima</option>
+                <option value="Arequipa">Arequipa</option>
+                <option value="Trujillo">Trujillo</option>
+              </select>
+            </div>
+            <div class="field field-action">
+              <button class="btn btn-primary" type="submit">Buscar</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="coverage-result" id="coverage-resultado" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Locales</h2>
+          <p>Puntos de atención con dirección, horario y teléfono.</p>
+        </div>
+        <div class="field filter-field">
+          <label for="locales-ciudad">Filtrar por ciudad</label>
+          <select id="locales-ciudad">
+            <option value="">Todas</option>
+            <option value="Lima">Lima</option>
+            <option value="Arequipa">Arequipa</option>
+            <option value="Trujillo">Trujillo</option>
+          </select>
+        </div>
+        <div class="grid-cards cols-3" id="coverage-locales"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Por qué nosotros</h2>
+          <p>Cuatro razones para pedir gas con Pin-Gas.</p>
+        </div>
+        <div class="grid-cards cols-4">
+          <article class="card">
+            <h3>Cobertura en tres ciudades</h3>
+            <p>Atendemos zonas habilitadas en Lima, Arequipa y Trujillo.</p>
+          </article>
+          <article class="card">
+            <h3>Entrega el mismo día</h3>
+            <p>En zonas habilitadas coordinamos la entrega durante la jornada.</p>
+          </article>
+          <article class="card">
+            <h3>Personal capacitado</h3>
+            <p>El equipo revisa la conexión y trabaja con medidas de seguridad.</p>
+          </article>
+          <article class="card">
+            <h3>Precios visibles</h3>
+            <p>Los valores de cilindros, recargas y servicios se muestran en soles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Pin-Gas. Gas seguro, a tiempo.</strong>
+        <p class="small">Distribución de gas doméstico e industrial.</p>
+      </div>
+      <div>
+        <strong>Páginas</strong>
+        <ul class="footer-links">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="cobertura.html">Cobertura</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="ayuda.html">Ayuda</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Centrales</strong>
+        <ul class="footer-phones" id="footer-centrales"></ul>
+      </div>
+    </div>
+    <div class="container footer-legal">
+      Sitio demostrativo. Datos ficticios. © <span data-year>2026</span> Pin-Gas.
+    </div>
+  </footer>
+
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-labelledby="cookie-titulo" aria-describedby="cookie-texto" hidden>
+    <p id="cookie-titulo"><strong>Uso de cookies</strong></p>
+    <p id="cookie-texto">Usamos almacenamiento local para recordar tu decisión y el carrito. No cargamos cookies de terceros.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary" id="cookie-aceptar" type="button">Aceptar</button>
+      <button class="btn btn-secondary" id="cookie-rechazar" type="button">Rechazar</button>
+    </div>
+  </div>
+
+  <script src="js/data/cobertura.js"></script>
+  <script src="js/data/locales.js"></script>
+  <script src="js/data/contactos.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/cookies.js"></script>
+  <script src="js/coverage.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

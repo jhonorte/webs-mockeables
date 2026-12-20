@@ -1,0 +1,2109 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oído &amp; Ley | Estudio jurídico en el Perú</title>
+<meta name="description" content="Oído & Ley: bufete peruano con sedes en Lima, Arequipa, Trujillo, Cusco y Piura. Escuchamos tu caso y defendemos tu derecho.">
+<meta name="theme-color" content="#0B192C">
+
+<style>
+/* =========================================================
+   1. TOKENS DE DISEÑO
+   ========================================================= */
+:root {
+  /* Marca */
+  --navy-900: #0B192C;
+  --navy-800: #13294B;
+  --navy-700: #1C3A66;
+  --navy-600: #2B4C7E;
+  --gold: #C5A059;
+  --gold-dark: #A8843F;
+  --gold-soft: #EFE3C8;
+
+  /* Superficies y texto */
+  --white: #FFFFFF;
+  --ivory: #F7F8FA;
+  --line: #E2E6EC;
+  --text: #0B192C;
+  --text-soft: #4A5870;
+  --text-on-dark: #E8ECF3;
+  --text-on-dark-soft: #AEB9CC;
+
+  /* Estados */
+  --ok: #1F7A4D;
+  --warn: #B26A00;
+  --danger: #B3261E;
+
+  /* Tipografía */
+  --font-serif: "Cormorant Garamond", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+
+  /* Espaciado */
+  --s-1: .25rem; --s-2: .5rem; --s-3: .75rem; --s-4: 1rem;
+  --s-5: 1.5rem; --s-6: 2rem; --s-7: 3rem; --s-8: 4.5rem; --s-9: 6rem;
+
+  /* Radios y sombras */
+  --r-sm: 6px; --r-md: 12px; --r-lg: 20px;
+  --shadow-1: 0 1px 2px rgba(11,25,44,.06), 0 2px 8px rgba(11,25,44,.06);
+  --shadow-2: 0 8px 28px rgba(11,25,44,.14);
+
+  --container: 1180px;
+  --header-h: 72px;
+}
+
+/* =========================================================
+   2. BASE
+   ========================================================= */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: var(--font-serif); line-height: 1.15; margin: 0 0 var(--s-3); font-weight: 700; letter-spacing: .005em; }
+p { margin: 0 0 var(--s-4); }
+a { color: inherit; }
+img, svg { max-width: 100%; }
+button, select, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul { margin: 0; padding: 0; list-style: none; }
+[hidden] { display: none !important; }
+
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--s-5); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: var(--s-4); top: -60px; z-index: 200;
+  background: var(--gold); color: var(--navy-900); padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-sm); font-weight: 600; text-decoration: none;
+}
+.skip-link:focus { top: var(--s-3); }
+
+/* Botones */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  padding: .8rem 1.4rem; border-radius: 999px; border: 2px solid transparent;
+  font-weight: 600; font-size: .95rem; text-decoration: none; line-height: 1.2;
+  transition: background .2s, color .2s, border-color .2s, transform .15s;
+}
+.btn:active { transform: translateY(1px); }
+.btn-gold { background: var(--gold); color: var(--navy-900); }
+.btn-gold:hover { background: var(--gold-dark); color: var(--white); }
+.btn-outline-light { border-color: rgba(255,255,255,.55); color: var(--white); background: transparent; }
+.btn-outline-light:hover { background: var(--white); color: var(--navy-900); border-color: var(--white); }
+.btn-navy { background: var(--navy-900); color: var(--white); }
+.btn-navy:hover { background: var(--navy-700); }
+.btn-ghost { border-color: var(--line); background: var(--white); color: var(--navy-900); }
+.btn-ghost:hover { border-color: var(--navy-900); }
+.btn-sm { padding: .5rem 1rem; font-size: .85rem; }
+
+/* Eyebrow / títulos de sección */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: var(--s-3);
+  font-size: .78rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold-dark); margin-bottom: var(--s-3);
+}
+.eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
+.on-dark .eyebrow, .eyebrow.light { color: var(--gold); }
+.section { padding-block: var(--s-8); }
+.section-head { max-width: 680px; margin-bottom: var(--s-6); }
+.section-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+.section-head p { color: var(--text-soft); }
+
+/* =========================================================
+   3. HEADER Y NAVEGACIÓN SPA
+   ========================================================= */
+.site-header {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--navy-900); color: var(--white);
+  border-bottom: 1px solid rgba(197,160,89,.35);
+}
+.header-inner { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); }
+.brand { display: flex; align-items: center; gap: var(--s-3); text-decoration: none; }
+.brand-mark { width: 40px; height: 40px; flex: none; }
+.brand-name { font-family: var(--font-serif); font-size: 1.55rem; font-weight: 700; letter-spacing: .02em; line-height: 1; }
+.brand-name span { color: var(--gold); }
+.brand-tag { display: block; font-family: var(--font-sans); font-size: .62rem; letter-spacing: .22em; text-transform: uppercase; color: var(--text-on-dark-soft); margin-top: 4px; font-weight: 500; }
+
+.nav-toggle {
+  display: none; background: none; border: 1px solid rgba(255,255,255,.3);
+  color: var(--white); border-radius: var(--r-sm); padding: .45rem .6rem;
+}
+.main-nav ul { display: flex; gap: var(--s-1); align-items: center; }
+.main-nav a {
+  display: block; padding: .55rem 1rem; border-radius: 999px; text-decoration: none;
+  font-size: .92rem; font-weight: 500; color: var(--text-on-dark); position: relative;
+  transition: background .2s, color .2s;
+}
+.main-nav a:hover { background: rgba(255,255,255,.08); }
+.main-nav a[aria-current="page"] { color: var(--navy-900); background: var(--gold); font-weight: 600; }
+
+/* =========================================================
+   4. VISTAS (SPA)
+   ========================================================= */
+.view:focus { outline: none; }
+.view-enter { animation: viewIn .45s ease both; }
+@keyframes viewIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+/* =========================================================
+   5. INICIO — HERO
+   ========================================================= */
+.hero {
+  position: relative; overflow: hidden; color: var(--white);
+  background:
+    radial-gradient(1100px 500px at 85% -10%, rgba(197,160,89,.18), transparent 60%),
+    linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 100%);
+  padding-block: var(--s-9) var(--s-8);
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+}
+.hero-grid { position: relative; z-index: 1; display: grid; gap: var(--s-7); grid-template-columns: 1.15fr .85fr; align-items: center; }
+.hero h1 { font-size: clamp(2.5rem, 5.4vw, 4.4rem); margin-bottom: var(--s-5); }
+.hero h1 em { font-style: italic; color: var(--gold); }
+.hero-lead { font-size: 1.12rem; color: var(--text-on-dark); max-width: 560px; margin-bottom: var(--s-6); }
+.hero-cta { display: flex; flex-wrap: wrap; gap: var(--s-3); }
+.hero-stats { display: flex; flex-wrap: wrap; gap: var(--s-6); margin-top: var(--s-7); padding-top: var(--s-5); border-top: 1px solid rgba(255,255,255,.14); }
+.stat strong { display: block; font-family: var(--font-serif); font-size: 2.4rem; color: var(--gold); line-height: 1; }
+.stat span { font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--text-on-dark-soft); }
+
+.hero-emblem {
+  justify-self: center; width: min(360px, 80%); aspect-ratio: 1;
+  display: grid; place-items: center; border-radius: 50%;
+  border: 1px solid rgba(197,160,89,.5);
+  background: radial-gradient(circle at 50% 40%, rgba(197,160,89,.14), transparent 65%);
+  position: relative;
+}
+.hero-emblem::before { content: ""; position: absolute; inset: 14px; border-radius: 50%; border: 1px dashed rgba(197,160,89,.35); }
+.hero-emblem svg { width: 58%; height: auto; }
+
+/* =========================================================
+   6. INICIO — SEDES (filtro, selector y panel)
+   ========================================================= */
+.sedes-section { background: var(--white); }
+.sedes-toolbar {
+  display: flex; flex-wrap: wrap; align-items: end; gap: var(--s-5);
+  justify-content: space-between; margin-bottom: var(--s-5);
+}
+.field { display: flex; flex-direction: column; gap: var(--s-2); min-width: 260px; }
+.field label { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-soft); }
+.select {
+  appearance: none; -webkit-appearance: none;
+  padding: .8rem 2.6rem .8rem 1rem; border: 1.5px solid var(--line); border-radius: var(--r-md);
+  background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230B192C' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 1rem center;
+  font-weight: 500;
+}
+.select:hover { border-color: var(--navy-700); }
+.sedes-status { font-size: .95rem; color: var(--text-soft); margin: 0; }
+.sedes-status strong { color: var(--navy-900); }
+
+.sede-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-5); }
+.chip {
+  padding: .45rem .95rem; border-radius: 999px; border: 1.5px solid var(--line);
+  background: var(--white); font-size: .85rem; font-weight: 600; transition: all .2s;
+}
+.chip:hover:not(:disabled) { border-color: var(--navy-900); }
+.chip[aria-pressed="true"] { background: var(--navy-900); border-color: var(--navy-900); color: var(--white); }
+.chip:disabled { opacity: .4; cursor: not-allowed; text-decoration: line-through; }
+
+/* Panel de sede */
+.sede-panel {
+  background: var(--ivory); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: var(--s-6);
+}
+.sede-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-bottom: var(--s-2); }
+.sede-panel h3 { font-size: 2.1rem; margin: 0; }
+.badge { display: inline-block; padding: .2rem .7rem; border-radius: 999px; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--gold-soft); color: #6D5421; }
+.sede-region { color: var(--text-soft); margin-bottom: var(--s-5); }
+.sede-info { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-bottom: var(--s-5); }
+.info-item { display: flex; gap: var(--s-3); align-items: flex-start; font-size: .94rem; }
+.info-item svg { width: 22px; height: 22px; flex: none; color: var(--gold-dark); margin-top: 2px; }
+.info-item b { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 2px; }
+.tags { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-5); }
+.tag { padding: .25rem .7rem; border-radius: 999px; font-size: .78rem; font-weight: 600; background: var(--white); border: 1px solid var(--line); }
+.tag.is-match { background: var(--navy-900); color: var(--white); border-color: var(--navy-900); }
+.panel-sub { font-family: var(--font-sans); font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-soft); margin-bottom: var(--s-3); }
+
+.lawyer-list { display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); }
+.lawyer {
+  display: grid; grid-template-columns: auto 1fr auto; gap: var(--s-3); align-items: center;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3) var(--s-4);
+  transition: box-shadow .2s, border-color .2s;
+}
+.lawyer:hover { box-shadow: var(--shadow-1); border-color: var(--gold); }
+.avatar {
+  width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; flex: none;
+  background: var(--navy-800); color: var(--gold); font-family: var(--font-serif); font-weight: 700; font-size: 1.15rem;
+  border: 2px solid var(--gold);
+}
+.lawyer-name { font-weight: 700; line-height: 1.25; }
+.lawyer-meta { font-size: .82rem; color: var(--text-soft); }
+.lawyer-contact { font-size: .82rem; color: var(--text); margin-top: 2px; }
+.lawyer-actions { display: flex; gap: var(--s-2); flex-wrap: wrap; justify-content: flex-end; }
+.empty-note { padding: var(--s-4); border: 1px dashed var(--line); border-radius: var(--r-md); color: var(--text-soft); font-size: .92rem; background: var(--white); }
+
+/* =========================================================
+   7. INICIO — ESPECIALIDADES DESTACADAS
+   ========================================================= */
+.featured { background: var(--ivory); }
+.featured-head { display: flex; flex-wrap: wrap; gap: var(--s-4); align-items: end; justify-content: space-between; }
+.cards-4 { display: grid; gap: var(--s-5); grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.spec-card {
+  position: relative; display: flex; flex-direction: column; text-decoration: none;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: var(--s-5); transition: transform .25s, box-shadow .25s, border-color .25s; overflow: hidden;
+}
+.spec-card::before { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; transition: transform .3s; }
+.spec-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-2); border-color: transparent; }
+.spec-card:hover::before { transform: scaleX(1); }
+.spec-icon { width: 52px; height: 52px; border-radius: var(--r-md); display: grid; place-items: center; background: var(--navy-900); color: var(--gold); margin-bottom: var(--s-4); }
+.spec-icon svg { width: 26px; height: 26px; }
+.spec-card h3 { font-size: 1.4rem; }
+.spec-card p { color: var(--text-soft); font-size: .93rem; flex: 1; }
+.spec-link { font-weight: 700; font-size: .88rem; color: var(--gold-dark); display: inline-flex; gap: var(--s-2); align-items: center; }
+.spec-link svg { width: 16px; height: 16px; transition: transform .2s; }
+.spec-card:hover .spec-link svg { transform: translateX(4px); }
+.spec-count { font-size: .78rem; color: var(--text-soft); margin-bottom: var(--s-3); }
+
+/* =========================================================
+   8. INICIO — CONTACTO INSTITUCIONAL
+   ========================================================= */
+.contact { background: var(--navy-900); color: var(--white); position: relative; overflow: hidden; }
+.contact::before { content: ""; position: absolute; right: -140px; top: -140px; width: 420px; height: 420px; border-radius: 50%; border: 1px solid rgba(197,160,89,.3); }
+.contact .section-head p { color: var(--text-on-dark-soft); }
+.contact-grid { position: relative; display: grid; gap: var(--s-5); grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.contact-card { background: var(--navy-800); border: 1px solid rgba(255,255,255,.08); border-radius: var(--r-lg); padding: var(--s-5); }
+.contact-card svg { width: 28px; height: 28px; color: var(--gold); margin-bottom: var(--s-3); }
+.contact-card h3 { font-size: 1.15rem; font-family: var(--font-sans); font-weight: 600; letter-spacing: .02em; margin-bottom: var(--s-2); }
+.contact-card p { color: var(--text-on-dark-soft); font-size: .92rem; margin-bottom: var(--s-2); }
+.contact-card a { color: var(--white); font-weight: 600; text-decoration-color: var(--gold); text-underline-offset: 4px; }
+.contact-card a:hover { color: var(--gold); }
+.contact-card .contact-text { color: var(--white); font-weight: 600; }
+.quick-links { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3); margin-top: var(--s-6); }
+.quick-text { color: var(--text-on-dark); font-weight: 600; padding: .8rem 1.2rem; border: 2px solid rgba(255,255,255,.2); border-radius: 999px; font-size: .95rem; }
+
+/* =========================================================
+   8b. VISTA EXPEDIENTES Y ABOGADOS
+   ========================================================= */
+.page-hero {
+  position: relative; overflow: hidden; color: var(--white);
+  background:
+    radial-gradient(900px 380px at 90% -20%, rgba(197,160,89,.2), transparent 60%),
+    linear-gradient(160deg, var(--navy-900) 0%, var(--navy-800) 100%);
+  padding-block: var(--s-8) var(--s-7);
+}
+.page-hero h1 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); margin-bottom: var(--s-4); }
+.page-hero h1 em { font-style: italic; color: var(--gold); }
+.page-hero p { max-width: 640px; color: var(--text-on-dark); font-size: 1.08rem; margin: 0; }
+
+/* Cómo funciona */
+.steps { display: grid; gap: var(--s-5); grid-template-columns: repeat(4, minmax(0, 1fr)); counter-reset: paso; }
+.step { position: relative; background: var(--ivory); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-5); }
+.step-num {
+  width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--navy-900); color: var(--gold); border: 2px solid var(--gold);
+  font-family: var(--font-serif); font-size: 1.3rem; font-weight: 700; margin-bottom: var(--s-4);
+}
+.step h3 { font-size: 1.25rem; }
+.step p { color: var(--text-soft); font-size: .93rem; margin: 0; }
+.step:not(:last-child)::after {
+  content: ""; position: absolute; top: 46px; right: calc(var(--s-5) * -1); width: var(--s-5); height: 2px;
+  background: repeating-linear-gradient(90deg, var(--gold) 0 5px, transparent 5px 10px);
+}
+
+/* Formulario */
+.exp-section { background: var(--ivory); }
+.exp-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, .8fr); gap: var(--s-6); align-items: start; }
+.form-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-6); box-shadow: var(--shadow-1); }
+.prefill-note { display: flex; gap: var(--s-3); align-items: flex-start; background: var(--gold-soft); color: #5B4515; border-radius: var(--r-md); padding: var(--s-3) var(--s-4); margin-bottom: var(--s-5); font-size: .92rem; }
+.fs { border: 0; padding: 0; margin: 0 0 var(--s-6); min-width: 0; }
+.fs legend { font-family: var(--font-serif); font-size: 1.4rem; font-weight: 700; padding: 0; margin-bottom: var(--s-4); width: 100%; border-bottom: 1px solid var(--line); padding-bottom: var(--s-2); }
+.fs legend span { color: var(--gold-dark); margin-right: var(--s-2); }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); }
+.f { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
+.f.span-2 { grid-column: 1 / -1; }
+.f > label, .f-label { font-size: .85rem; font-weight: 600; }
+.f > label .opt, .f-label .opt { font-weight: 400; color: var(--text-soft); }
+.input, .textarea {
+  width: 100%; padding: .8rem 1rem; border: 1.5px solid var(--line); border-radius: var(--r-md);
+  background: var(--white); transition: border-color .2s, box-shadow .2s;
+}
+.textarea { min-height: 150px; resize: vertical; line-height: 1.5; }
+.input:hover, .textarea:hover, .select:hover { border-color: var(--navy-700); }
+.input:focus, .textarea:focus, .select:focus { outline: none; border-color: var(--gold-dark); box-shadow: 0 0 0 3px rgba(197,160,89,.3); }
+.f .select { width: 100%; }
+.f [aria-invalid="true"] { border-color: var(--danger); background-color: #FDF3F2; }
+.err { color: var(--danger); font-size: .82rem; font-weight: 600; margin: 0; }
+.hint { color: var(--text-soft); font-size: .82rem; margin: 0; }
+.counter { text-align: right; color: var(--text-soft); font-size: .8rem; margin: 0; }
+.counter.is-bad { color: var(--danger); font-weight: 600; }
+
+.urg-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3); }
+.urg-opt { position: relative; display: block; cursor: pointer; }
+.urg-opt input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.urg-card { display: block; height: 100%; padding: var(--s-3) var(--s-4); border: 1.5px solid var(--line); border-radius: var(--r-md); transition: all .2s; }
+.urg-card b { display: block; font-size: .95rem; }
+.urg-card small { color: var(--text-soft); font-size: .8rem; line-height: 1.3; display: block; }
+.urg-opt:hover .urg-card { border-color: var(--navy-700); }
+.urg-opt input:checked + .urg-card { border-color: var(--navy-900); background: var(--ivory); box-shadow: inset 0 0 0 1px var(--navy-900); }
+.urg-opt input:focus-visible + .urg-card { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.f > label.check { font-weight: 400; font-size: .9rem; }
+.check { display: flex; gap: var(--s-3); align-items: flex-start; font-size: .9rem; cursor: pointer; }
+.check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--navy-900); flex: none; }
+.form-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5); }
+
+/* Panel lateral: abogado asignado */
+.assign-aside { position: sticky; top: calc(var(--header-h) + var(--s-4)); }
+.assign-card { background: var(--navy-900); color: var(--white); border-radius: var(--r-lg); padding: var(--s-5); box-shadow: var(--shadow-2); }
+.assign-card h2 { font-size: 1.4rem; color: var(--white); }
+.assign-card .eyebrow { margin-bottom: var(--s-2); }
+.assign-empty { color: var(--text-on-dark-soft); font-size: .93rem; margin: 0; }
+.assign-lawyer { display: flex; gap: var(--s-3); align-items: center; margin-bottom: var(--s-4); }
+.assign-lawyer .avatar { width: 56px; height: 56px; font-size: 1.4rem; background: var(--navy-800); }
+.assign-lawyer strong { display: block; font-size: 1.05rem; line-height: 1.25; }
+.assign-lawyer span { color: var(--text-on-dark-soft); font-size: .85rem; }
+.assign-list { display: grid; gap: var(--s-2); font-size: .9rem; margin-bottom: var(--s-4); }
+.assign-list div { display: flex; justify-content: space-between; gap: var(--s-3); border-bottom: 1px solid rgba(255,255,255,.1); padding-bottom: var(--s-2); }
+.assign-list dt, .assign-list dd { margin: 0; }
+.assign-list dt { color: var(--text-on-dark-soft); }
+.assign-list dd { text-align: right; font-weight: 600; }
+.assign-note { background: rgba(197,160,89,.15); border: 1px solid rgba(197,160,89,.4); border-radius: var(--r-md); padding: var(--s-3); font-size: .85rem; margin: 0; color: var(--text-on-dark); }
+.tag-assign { display: inline-block; padding: .2rem .65rem; border-radius: 999px; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--gold); color: var(--navy-900); margin-bottom: var(--s-3); }
+
+/* Lista de expedientes */
+.exp-list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--s-4); }
+.exp-grid { display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+.exp-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-5); display: flex; flex-direction: column; gap: var(--s-3); transition: box-shadow .2s, border-color .2s; }
+.exp-card:hover { box-shadow: var(--shadow-2); border-color: var(--gold); }
+.exp-card.is-new { animation: flash 2.4s ease; }
+@keyframes flash { 0%, 40% { box-shadow: 0 0 0 4px rgba(197,160,89,.6); } 100% { box-shadow: none; } }
+.exp-top { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2); justify-content: space-between; }
+.exp-code { font-family: var(--font-serif); font-size: 1.35rem; font-weight: 700; color: var(--navy-900); letter-spacing: .02em; }
+.exp-card h3 { font-family: var(--font-sans); font-size: 1rem; font-weight: 600; margin: 0; }
+.exp-resumen { color: var(--text-soft); font-size: .9rem; margin: 0; flex: 1; }
+.exp-meta { font-size: .82rem; color: var(--text-soft); display: grid; gap: 2px; }
+.exp-meta b { color: var(--text); font-weight: 600; }
+.pill { display: inline-block; padding: .15rem .65rem; border-radius: 999px; font-size: .72rem; font-weight: 700; letter-spacing: .05em; }
+.est-asignado { background: #E4ECF8; color: #1C3A66; }
+.est-evaluacion { background: var(--gold-soft); color: #6D5421; }
+.est-seguimiento { background: #DCF1E5; color: #17603C; }
+.urg-normal { background: #EEF0F4; color: #3B475C; }
+.urg-prioritaria { background: #FDEBC8; color: #7A4A00; }
+.urg-urgente { background: #FBDDDA; color: #8E1A12; }
+.pill-demo { background: var(--white); border: 1px dashed var(--text-soft); color: var(--text-soft); }
+.mini-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 0; padding: 0; list-style: none; }
+.mini-steps li { font-size: .68rem; text-align: center; color: var(--text-soft); padding-top: 10px; position: relative; }
+.mini-steps li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--line); }
+.mini-steps li.done { color: var(--text); font-weight: 600; }
+.mini-steps li.done::before { background: var(--gold); }
+.exp-actions { display: flex; gap: var(--s-2); flex-wrap: wrap; }
+.btn-danger-ghost { border-color: var(--line); background: var(--white); color: var(--danger); }
+.btn-danger-ghost:hover { border-color: var(--danger); }
+.btn-danger { background: var(--danger); color: var(--white); }
+.btn-danger:hover { background: #8E1A12; }
+.exp-empty { text-align: center; padding: var(--s-7) var(--s-5); border: 2px dashed var(--line); border-radius: var(--r-lg); color: var(--text-soft); background: var(--ivory); }
+.exp-empty strong { display: block; font-family: var(--font-serif); font-size: 1.4rem; color: var(--text); margin-bottom: var(--s-2); }
+
+/* Contenido de modales de expediente */
+.detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-4); margin-bottom: var(--s-4); }
+.detail-grid div { font-size: .93rem; }
+.detail-grid b { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 2px; }
+.detail-grid .full { grid-column: 1 / -1; }
+.detail-box { background: var(--ivory); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-4); font-size: .93rem; white-space: pre-wrap; }
+.modal-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: flex-end; margin-top: var(--s-5); }
+.success-code { text-align: center; padding: var(--s-4); background: var(--navy-900); color: var(--white); border-radius: var(--r-md); margin-bottom: var(--s-4); }
+.success-code small { display: block; color: var(--text-on-dark-soft); letter-spacing: .14em; text-transform: uppercase; font-size: .72rem; }
+.success-code strong { display: block; font-family: var(--font-serif); font-size: 2.4rem; color: var(--gold); line-height: 1.2; }
+
+/* =========================================================
+   8c. VISTA ESPECIALIDADES
+   ========================================================= */
+.filter-bar {
+  display: flex; flex-wrap: wrap; align-items: end; gap: var(--s-4) var(--s-5);
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: var(--s-5); box-shadow: var(--shadow-1); margin-bottom: var(--s-6);
+}
+.filter-bar .field { flex: 1 1 240px; }
+.filter-bar .select { width: 100%; }
+.filter-status { flex: 1 1 100%; margin: 0; font-size: .95rem; color: var(--text-soft); }
+.filter-status strong { color: var(--navy-900); }
+.esp-list { display: grid; gap: var(--s-5); }
+.esp-card {
+  display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--s-6);
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg);
+  padding: var(--s-6); position: relative; overflow: hidden; scroll-margin-top: calc(var(--header-h) + var(--s-4));
+  transition: box-shadow .25s, border-color .25s;
+}
+.esp-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--gold); }
+.esp-card:hover { box-shadow: var(--shadow-2); }
+.esp-card.is-focus { animation: flash 2.4s ease; border-color: var(--gold); }
+.esp-info h3 { font-size: 1.9rem; }
+.esp-info > p { color: var(--text-soft); }
+.esp-tags { display: flex; flex-wrap: wrap; gap: var(--s-2); margin: var(--s-4) 0 var(--s-5); }
+.esp-lawyers .lawyer-list { grid-template-columns: 1fr; }
+.esp-lawyers .lawyer { background: var(--ivory); }
+.esp-lawyers .lawyer:hover { background: var(--white); }
+.esp-cta { margin-top: var(--s-7); text-align: center; background: var(--navy-900); color: var(--white); border-radius: var(--r-lg); padding: var(--s-7) var(--s-5); }
+.esp-cta h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.esp-cta p { color: var(--text-on-dark-soft); max-width: 560px; margin-inline: auto; margin-bottom: var(--s-5); }
+
+/* =========================================================
+   9. VISTA GUÍAS Y ARTÍCULOS
+   ========================================================= */
+.chip-bar { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.guias-filter { background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-5); box-shadow: var(--shadow-1); margin-bottom: var(--s-7); }
+.guias-filter .f-label { display: block; margin-bottom: var(--s-3); font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-soft); }
+.guias-filter .filter-status { margin-top: var(--s-4); }
+.block-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-5); }
+.block-head h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0; }
+.block-head p { color: var(--text-soft); margin: var(--s-2) 0 0; max-width: 640px; }
+.block-count { font-size: .85rem; font-weight: 700; color: var(--gold-dark); letter-spacing: .08em; text-transform: uppercase; }
+.content-block + .content-block { margin-top: var(--s-8); padding-top: var(--s-7); border-top: 1px solid var(--line); }
+.content-grid { display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+
+.guia-card, .art-card {
+  position: relative; display: flex; flex-direction: column; gap: var(--s-3); overflow: hidden;
+  background: var(--white); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-5);
+  transition: transform .25s, box-shadow .25s, border-color .25s;
+}
+.guia-card::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 4px; background: var(--gold); }
+.guia-card:hover, .art-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-2); border-color: transparent; }
+.guia-top { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); }
+.guia-card .spec-icon { margin: 0; }
+.guia-card h3, .art-card h3 { font-size: 1.4rem; margin: 0; }
+.guia-card p, .art-card p { color: var(--text-soft); font-size: .93rem; margin: 0; flex: 1; }
+.meta-row { display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-3); font-size: .8rem; color: var(--text-soft); }
+.meta-row span + span::before { content: "·"; margin-right: var(--s-3); }
+.card-actions { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-2); }
+.art-card .cat-line { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.art-author { display: flex; align-items: center; gap: var(--s-3); padding-top: var(--s-3); border-top: 1px solid var(--line); font-size: .85rem; }
+.art-author .avatar { width: 36px; height: 36px; font-size: .95rem; }
+.art-author b { display: block; line-height: 1.2; }
+.art-author span { color: var(--text-soft); font-size: .78rem; }
+
+/* Lector (modal) */
+.reader-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); font-size: .85rem; color: var(--text-soft); margin-bottom: var(--s-4); }
+.reader-lead { font-size: 1.05rem; color: var(--text); font-family: var(--font-serif); font-style: italic; margin-bottom: var(--s-5); }
+.guide-steps { list-style: none; margin: 0 0 var(--s-5); padding: 0; counter-reset: gs; display: grid; gap: var(--s-4); }
+.guide-steps li { counter-increment: gs; position: relative; padding-left: 56px; }
+.guide-steps li::before {
+  content: counter(gs); position: absolute; left: 0; top: 0; width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--navy-900); color: var(--gold); border: 2px solid var(--gold);
+  font-family: var(--font-serif); font-weight: 700; font-size: 1.15rem;
+}
+.guide-steps h3 { font-size: 1.2rem; margin: 0 0 4px; }
+.guide-steps p { margin: 0; color: var(--text-soft); font-size: .95rem; }
+.article-body p { font-size: 1rem; line-height: 1.75; margin-bottom: var(--s-4); }
+.article-body p:first-child::first-letter { font-family: var(--font-serif); font-size: 3rem; float: left; line-height: .9; padding: 4px 8px 0 0; color: var(--gold-dark); font-weight: 700; }
+.reader-author { display: flex; align-items: center; gap: var(--s-3); background: var(--ivory); border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); margin: var(--s-4) 0; }
+.reader-author .avatar { width: 44px; height: 44px; }
+.reader-author b { display: block; }
+.reader-author span { font-size: .82rem; color: var(--text-soft); }
+.disclaimer { font-size: .82rem; color: var(--text-soft); border-left: 3px solid var(--gold); padding-left: var(--s-3); margin: var(--s-4) 0 0; }
+
+/* Aviso flotante */
+.toast {
+  position: fixed; left: 50%; bottom: var(--s-5); z-index: 300; transform: translate(-50%, 24px);
+  max-width: min(92vw, 460px); padding: var(--s-3) var(--s-5); border-radius: var(--r-md);
+  background: var(--navy-900); color: var(--white); border: 1px solid var(--gold); box-shadow: var(--shadow-2);
+  font-size: .92rem; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s;
+}
+.toast.is-show { opacity: 1; transform: translate(-50%, 0); }
+
+/* =========================================================
+   10. MODAL
+   ========================================================= */
+.modal { border: 0; border-radius: var(--r-lg); padding: 0; width: min(720px, calc(100% - 2rem)); max-height: 86vh; box-shadow: var(--shadow-2); color: var(--text); }
+.modal::backdrop { background: rgba(11,25,44,.65); backdrop-filter: blur(3px); }
+.modal-head { display: flex; justify-content: space-between; align-items: start; gap: var(--s-4); padding: var(--s-5) var(--s-5) var(--s-3); border-bottom: 1px solid var(--line); background: var(--ivory); }
+.modal-head h2 { margin: 0; font-size: 1.6rem; }
+.modal-close { background: var(--white); border: 1px solid var(--line); width: 40px; height: 40px; border-radius: 50%; font-size: 1.3rem; line-height: 1; flex: none; }
+.modal-close:hover { border-color: var(--navy-900); }
+.modal-body { padding: var(--s-5); overflow: auto; max-height: calc(86vh - 90px); }
+
+/* =========================================================
+   11. FOOTER
+   ========================================================= */
+.site-footer { background: #07111F; color: var(--text-on-dark-soft); padding-block: var(--s-7) var(--s-5); font-size: .9rem; }
+.footer-grid { display: grid; gap: var(--s-6); grid-template-columns: 1.4fr 1fr 1fr; margin-bottom: var(--s-6); }
+.site-footer h2 { font-family: var(--font-sans); font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: var(--s-3); }
+.site-footer li { margin-bottom: var(--s-2); }
+.site-footer a { text-decoration: none; }
+.site-footer a:hover { color: var(--white); text-decoration: underline; }
+.footer-brand .brand-name { color: var(--white); margin-bottom: var(--s-3); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: var(--s-4); display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: space-between; font-size: .8rem; }
+
+/* =========================================================
+   12. RESPONSIVE
+   ========================================================= */
+@media (max-width: 1060px) {
+  .cards-4, .contact-grid, .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step::after { display: none; }
+  .exp-layout { grid-template-columns: 1fr; }
+  .esp-card { grid-template-columns: 1fr; gap: var(--s-5); }
+  .assign-aside { position: static; }
+}
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-emblem { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .main-nav { position: absolute; left: 0; right: 0; top: var(--header-h); background: var(--navy-900); border-bottom: 1px solid rgba(197,160,89,.35); padding: var(--s-3) var(--s-5) var(--s-5); display: none; }
+  .main-nav.is-open { display: block; }
+  .main-nav ul { flex-direction: column; align-items: stretch; }
+  .main-nav a { padding: .85rem 1rem; border-radius: var(--r-sm); }
+  .footer-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .section { padding-block: var(--s-7); }
+  .hero { padding-block: var(--s-7); }
+  .cards-4, .contact-grid, .steps { grid-template-columns: 1fr; }
+  .form-grid, .urg-opts, .detail-grid { grid-template-columns: 1fr; }
+  .form-card { padding: var(--s-5) var(--s-4); }
+  .esp-card { padding: var(--s-5) var(--s-4); }
+  .sede-panel { padding: var(--s-5) var(--s-4); }
+  .lawyer { grid-template-columns: auto 1fr; }
+  .lawyer-actions { grid-column: 1 / -1; justify-content: flex-start; }
+  .field { min-width: 100%; }
+  .brand-tag { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<!-- =========================================================
+     HEADER PERSISTENTE
+     ========================================================= -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#inicio" aria-label="Oído &amp; Ley, ir al inicio">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" stroke="#C5A059" stroke-width="1.6"/>
+        <path d="M24 9v30M14 15h20M14 15l-5 11a5 5 0 0010 0l-5-11zM34 15l-5 11a5 5 0 0010 0l-5-11zM17 39h14" stroke="#C5A059" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-name">Oído <span>&amp;</span> Ley<small class="brand-tag">Estudio Jurídico · Perú</small></span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú de navegación">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio" data-nav="inicio">Inicio</a></li>
+        <li><a href="#expedientes" data-nav="expedientes">Expedientes y abogados</a></li>
+        <li><a href="#especialidades" data-nav="especialidades">Especialidades</a></li>
+        <li><a href="#guias" data-nav="guias">Guías y artículos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- =========================================================
+     CONTENEDOR DE VISTAS
+     ========================================================= -->
+<main id="contenido">
+
+  <!-- ===================== VISTA: INICIO ===================== -->
+  <section class="view" id="view-inicio" data-view="inicio" tabindex="-1" aria-labelledby="inicio-title" hidden>
+
+    <!-- Hero institucional -->
+    <div class="hero on-dark">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Estudio jurídico peruano · desde 1998</span>
+          <h1 id="inicio-title">Escuchamos tu caso.<br><em>Defendemos tu derecho.</em></h1>
+          <p class="hero-lead">
+            Somos un bufete con presencia en Lima, Arequipa, Trujillo, Cusco y Piura. Unimos
+            la cercanía de escuchar primero con el rigor técnico de abogados especializados
+            en el marco jurídico peruano.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-gold" href="#expedientes">Abrir un expediente</a>
+            <button class="btn btn-outline-light" type="button" data-scroll="sedes">Encontrar mi sede</button>
+          </div>
+          <div class="hero-stats" id="heroStats" aria-label="Cifras del estudio"></div>
+        </div>
+
+        <div class="hero-emblem" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="none" stroke="#C5A059" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M60 14v86M32 34h56M32 34L18 68a14 14 0 0028 0L32 34zM88 34L74 68a14 14 0 0028 0L88 34zM40 100h40M60 14a4 4 0 100 .01"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sedes -->
+    <div class="section sedes-section" id="sedes">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuestras sedes</span>
+          <h2>Un estudio cerca de ti, en todo el Perú</h2>
+          <p>Elige un servicio para ver qué sedes lo ofrecen y selecciona una ciudad para conocer su dirección, horarios y abogados disponibles.</p>
+        </div>
+
+        <div class="sedes-toolbar">
+          <div class="field">
+            <label for="serviceFilter">Tipo de servicio</label>
+            <select class="select" id="serviceFilter"></select>
+          </div>
+          <p class="sedes-status" id="sedesStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="sede-chips" id="sedeChips" role="group" aria-label="Seleccionar sede"></div>
+        <div class="sede-panel" id="sedePanel" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Especialidades destacadas -->
+    <div class="section featured">
+      <div class="container">
+        <div class="featured-head section-head" style="max-width:none">
+          <div style="max-width:680px">
+            <span class="eyebrow">Áreas de práctica</span>
+            <h2>Especialidades destacadas</h2>
+            <p style="margin:0">Cuatro de nuestras áreas más consultadas, con abogados colegiados y experiencia en tribunales y entidades públicas peruanas.</p>
+          </div>
+          <a class="btn btn-navy" href="#especialidades">Ver todas las especialidades</a>
+        </div>
+        <div class="cards-4" id="featuredCards"></div>
+      </div>
+    </div>
+
+    <!-- Contacto institucional -->
+    <div class="section contact on-dark" id="contacto">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Contacto</span>
+          <h2>Hablemos de tu caso</h2>
+          <p>Nuestro equipo de recepción te orientará hacia el abogado y la sede más adecuados.</p>
+        </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>
+            <h3>Central telefónica</h3>
+            <p>Lunes a viernes, 8:30 a 18:30</p>
+            <span class="contact-text">+51 1 612 4500</span>
+          </article>
+          <article class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <h3>Correo institucional</h3>
+            <p>Respondemos en menos de 24 horas hábiles</p>
+            <span class="contact-text">contacto@oidoyley.pe</span>
+          </article>
+          <article class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <h3>Sede principal</h3>
+            <p>Av. Camino Real 456, Torre Real, piso 12<br>San Isidro, Lima</p>
+            <a href="#inicio" data-open-sede="lima">Ver sede Lima</a>
+          </article>
+          <article class="contact-card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <h3>Horarios de atención</h3>
+            <p>Lun – Vie: 8:30 – 18:30<br>Sábados: 9:00 – 13:00</p>
+            <a href="#expedientes">Agendar evaluación</a>
+          </article>
+        </div>
+        <div class="quick-links">
+          <a class="btn btn-gold" href="#expedientes">Abrir un expediente</a>
+          <a class="btn btn-outline-light" href="#guias">Leer guías legales</a>
+          <span class="quick-text">WhatsApp: +51 999 000 111</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA: EXPEDIENTES Y ABOGADOS ===================== -->
+  <section class="view" id="view-expedientes" data-view="expedientes" tabindex="-1" aria-labelledby="exp-title" hidden>
+
+    <div class="page-hero on-dark">
+      <div class="container">
+        <span class="eyebrow">Expedientes y abogados</span>
+        <h1 id="exp-title">Abre tu expediente y encuentra <em>al abogado ideal</em></h1>
+        <p>Cuéntanos tu caso una sola vez. Lo emparejamos con el abogado colegiado que mejor se ajusta a tu especialidad y a tu ciudad, y te damos un código para seguir su avance.</p>
+      </div>
+    </div>
+
+    <!-- Cómo funciona -->
+    <div class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cómo funciona</span>
+          <h2>Cuatro pasos, de tu caso a tu abogado</h2>
+        </div>
+        <ol class="steps" style="list-style:none;padding:0;margin:0">
+          <li class="step">
+            <div class="step-num" aria-hidden="true">1</div>
+            <h3>Registro del caso</h3>
+            <p>Completas el formulario con tus datos y un resumen de lo ocurrido. Toma menos de cinco minutos.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">2</div>
+            <h3>Emparejamiento</h3>
+            <p>Asignamos un abogado según la especialidad y la ciudad. También puedes elegir al que prefieras.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">3</div>
+            <h3>Primera evaluación</h3>
+            <p>Tu abogado revisa el caso y te contacta en un máximo de 24 horas hábiles para la evaluación inicial.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">4</div>
+            <h3>Seguimiento</h3>
+            <p>Con tu código de expediente puedes ver el estado del caso en cualquier momento.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- Formulario -->
+    <div class="section exp-section" id="exp-formulario">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Nuevo expediente</span>
+          <h2>Abre tu expediente</h2>
+          <p>Los campos son obligatorios salvo que se indique lo contrario. Esta es una demostración: los datos se guardan solo en tu navegador.</p>
+        </div>
+
+        <div class="exp-layout">
+          <div class="form-card">
+            <div class="prefill-note" id="prefillNote" role="status" hidden></div>
+
+            <form id="expForm" novalidate>
+              <fieldset class="fs">
+                <legend><span>1.</span>Tus datos</legend>
+                <div class="form-grid">
+                  <div class="f span-2">
+                    <label for="f-nombre">Nombre completo</label>
+                    <input class="input" id="f-nombre" name="nombre" type="text" autocomplete="name" placeholder="Ej. María Fernanda Torres Quispe" maxlength="80" aria-describedby="err-nombre">
+                    <p class="err" id="err-nombre" hidden></p>
+                  </div>
+                  <div class="f">
+                    <label for="f-docTipo">Tipo de documento</label>
+                    <select class="select" id="f-docTipo" name="docTipo">
+                      <option value="DNI">DNI</option>
+                      <option value="RUC">RUC</option>
+                      <option value="CE">Carné de extranjería</option>
+                    </select>
+                  </div>
+                  <div class="f">
+                    <label for="f-doc">N.º de documento</label>
+                    <input class="input" id="f-doc" name="doc" type="text" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="8 dígitos" aria-describedby="err-doc">
+                    <p class="err" id="err-doc" hidden></p>
+                  </div>
+                  <div class="f">
+                    <label for="f-email">Correo electrónico</label>
+                    <input class="input" id="f-email" name="email" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.pe" aria-describedby="err-email">
+                    <p class="err" id="err-email" hidden></p>
+                  </div>
+                  <div class="f">
+                    <label for="f-telefono">Celular</label>
+                    <input class="input" id="f-telefono" name="telefono" type="tel" autocomplete="tel" placeholder="9XX XXX XXX" maxlength="16" aria-describedby="err-telefono">
+                    <p class="err" id="err-telefono" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="fs">
+                <legend><span>2.</span>Tu caso</legend>
+                <div class="form-grid">
+                  <div class="f">
+                    <label for="f-sede">Ciudad / sede</label>
+                    <select class="select" id="f-sede" name="sede" aria-describedby="err-sede"></select>
+                    <p class="err" id="err-sede" hidden></p>
+                  </div>
+                  <div class="f">
+                    <label for="f-esp">Especialidad</label>
+                    <select class="select" id="f-esp" name="esp" aria-describedby="err-esp"></select>
+                    <p class="err" id="err-esp" hidden></p>
+                  </div>
+                  <div class="f span-2">
+                    <label for="f-abogado">Abogado preferido <span class="opt">(opcional)</span></label>
+                    <select class="select" id="f-abogado" name="abogado" aria-describedby="hint-abogado err-abogado"></select>
+                    <p class="hint" id="hint-abogado"></p>
+                    <p class="err" id="err-abogado" hidden></p>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset class="fs">
+                <legend><span>3.</span>Urgencia y resumen</legend>
+                <div class="f" style="margin-bottom:var(--s-4)" role="radiogroup" aria-labelledby="urg-label">
+                  <span class="f-label" id="urg-label">Nivel de urgencia</span>
+                  <div class="urg-opts">
+                    <label class="urg-opt">
+                      <input type="radio" name="urgencia" value="normal" checked>
+                      <span class="urg-card"><b>Normal</b><small>Contacto en 24 a 48 h hábiles</small></span>
+                    </label>
+                    <label class="urg-opt">
+                      <input type="radio" name="urgencia" value="prioritaria">
+                      <span class="urg-card"><b>Prioritaria</b><small>Plazos próximos a vencer</small></span>
+                    </label>
+                    <label class="urg-opt">
+                      <input type="radio" name="urgencia" value="urgente">
+                      <span class="urg-card"><b>Urgente</b><small>Citación, detención o audiencia inminente</small></span>
+                    </label>
+                  </div>
+                </div>
+                <div class="f">
+                  <label for="f-resumen">Resumen del caso</label>
+                  <textarea class="textarea" id="f-resumen" name="resumen" maxlength="600" placeholder="Describe qué ocurrió, desde cuándo y qué esperas lograr (entre 30 y 600 caracteres)." aria-describedby="err-resumen count-resumen"></textarea>
+                  <p class="counter" id="count-resumen">0 / 600</p>
+                  <p class="err" id="err-resumen" hidden></p>
+                </div>
+              </fieldset>
+
+              <div class="f">
+                <label class="check" for="f-consent">
+                  <input type="checkbox" id="f-consent" name="consent" aria-describedby="err-consent">
+                  <span>Autorizo el tratamiento de mis datos personales para la gestión de mi expediente, conforme a la Ley N.º 29733, Ley de Protección de Datos Personales.</span>
+                </label>
+                <p class="err" id="err-consent" hidden></p>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-gold" type="submit">Abrir expediente</button>
+                <button class="btn btn-ghost" type="button" id="expReset">Limpiar formulario</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="assign-aside" aria-label="Abogado asignado">
+            <div class="assign-card" id="assignCard" aria-live="polite"></div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mis expedientes -->
+    <div class="section" id="exp-lista">
+      <div class="container">
+        <div class="exp-list-head section-head" style="max-width:none">
+          <div style="max-width:680px">
+            <span class="eyebrow">Seguimiento</span>
+            <h2 id="expListTitle">Mis expedientes registrados</h2>
+            <p style="margin:0">Aquí aparecen los expedientes que abras desde este navegador. Los dos primeros son ejemplos para que veas cómo se muestra el seguimiento.</p>
+          </div>
+        </div>
+        <div class="exp-grid" id="expGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA: ESPECIALIDADES ===================== -->
+  <section class="view" id="view-especialidades" data-view="especialidades" tabindex="-1" aria-labelledby="esp-title" hidden>
+
+    <div class="page-hero on-dark">
+      <div class="container">
+        <span class="eyebrow">Áreas de práctica</span>
+        <h1 id="esp-title">Especialidades y <em>equipo legal</em></h1>
+        <p>Seis áreas del derecho peruano, cada una con abogados colegiados asignados por sede. Filtra por materia o ciudad, conoce a quien atenderá tu caso y abre tu expediente en un clic.</p>
+      </div>
+    </div>
+
+    <div class="section exp-section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="field">
+            <label for="espFilterEsp">Materia</label>
+            <select class="select" id="espFilterEsp"></select>
+          </div>
+          <div class="field">
+            <label for="espFilterSede">Ciudad</label>
+            <select class="select" id="espFilterSede"></select>
+          </div>
+          <button type="button" class="btn btn-ghost" id="espClear">Limpiar filtros</button>
+          <p class="filter-status" id="espStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <div class="esp-list" id="espList"></div>
+
+        <div class="esp-cta">
+          <h2>¿No sabes qué especialidad necesitas?</h2>
+          <p>Abre tu expediente, cuéntanos tu caso y lo derivamos al abogado más adecuado según la materia y tu ciudad.</p>
+          <a class="btn btn-gold" href="#expedientes">Abrir un expediente</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA: GUÍAS Y ARTÍCULOS ===================== -->
+  <section class="view" id="view-guias" data-view="guias" tabindex="-1" aria-labelledby="guias-title" hidden>
+
+    <div class="page-hero on-dark">
+      <div class="container">
+        <span class="eyebrow">Conocimiento legal</span>
+        <h1 id="guias-title">Guías y <em>artículos</em></h1>
+        <p>Documentos prácticos paso a paso y análisis de nuestros abogados sobre el derecho peruano. Léelos aquí mismo o descarga la guía que necesites.</p>
+      </div>
+    </div>
+
+    <div class="section exp-section">
+      <div class="container">
+
+        <div class="guias-filter">
+          <span class="f-label" id="catLabel">Filtrar por categoría legal</span>
+          <div class="chip-bar" id="catChips" role="group" aria-labelledby="catLabel"></div>
+          <p class="filter-status" id="guiasStatus" role="status" aria-live="polite"></p>
+        </div>
+
+        <section class="content-block" aria-labelledby="guiasBlockTitle">
+          <div class="block-head">
+            <div>
+              <span class="eyebrow">Guías legales publicadas</span>
+              <h2 id="guiasBlockTitle">Guías paso a paso</h2>
+              <p>Documentos prácticos para resolver un trámite o un problema concreto. Léelos en pantalla o descárgalos en PDF.</p>
+            </div>
+            <span class="block-count" id="guiasCount"></span>
+          </div>
+          <div class="content-grid" id="guiasGrid"></div>
+        </section>
+
+        <section class="content-block" aria-labelledby="artBlockTitle">
+          <div class="block-head">
+            <div>
+              <span class="eyebrow">Artículos legales de interés</span>
+              <h2 id="artBlockTitle">Artículos de nuestro equipo</h2>
+              <p>Análisis y recomendaciones escritas por los abogados del estudio sobre temas de actualidad.</p>
+            </div>
+            <span class="block-count" id="artCount"></span>
+          </div>
+          <div class="content-grid" id="artGrid"></div>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- =========================================================
+     MODAL REUTILIZABLE
+     ========================================================= -->
+<dialog class="modal" id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head">
+    <h2 id="modalTitle"></h2>
+    <button class="modal-close" type="button" id="modalClose" aria-label="Cerrar">&times;</button>
+  </div>
+  <div class="modal-body" id="modalBody"></div>
+</dialog>
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-name">Oído <span style="color:var(--gold)">&amp;</span> Ley</div>
+        <p>Estudio jurídico peruano con sedes en Lima, Arequipa, Trujillo, Cusco y Piura. Escuchar primero, defender mejor.</p>
+      </div>
+      <nav aria-label="Navegación del pie de página">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#expedientes">Expedientes y abogados</a></li>
+          <li><a href="#especialidades">Especialidades</a></li>
+          <li><a href="#guias">Guías y artículos</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <ul>
+          <li>+51 1 612 4500</li>
+          <li>contacto@oidoyley.pe</li>
+          <li>San Isidro, Lima · Perú</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Oído &amp; Ley. Sitio de demostración con datos ficticios.</span>
+      <span>Maqueta: Kouda</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* =======================================================
+     MOCK_DATA — Fuente única de verdad (Perú)
+     ======================================================= */
+  const MOCK_DATA = {
+    especialidades: [
+      { id: "corporativo", nombre: "Corporativo y Societario", icono: "building",
+        resumen: "Constitución de sociedades, fusiones, contratos mercantiles y gobierno corporativo conforme a la Ley General de Sociedades." },
+      { id: "laboral", nombre: "Laboral", icono: "briefcase",
+        resumen: "Defensa de empleadores y trabajadores: despidos, beneficios sociales, SUNAFIL y negociación colectiva." },
+      { id: "penal-economico", nombre: "Penal Económico", icono: "shield",
+        resumen: "Delitos económicos, lavado de activos, delitos tributarios y compliance penal ante el Ministerio Público." },
+      { id: "civil-familia", nombre: "Civil y Familia", icono: "home",
+        resumen: "Sucesiones, alimentos, divorcios, contratos civiles y procesos de propiedad e inmuebles." },
+      { id: "tributario", nombre: "Tributario", icono: "coins",
+        resumen: "Planeamiento fiscal, fiscalizaciones y reclamaciones ante SUNAT y el Tribunal Fiscal." },
+      { id: "pi-consumidor", nombre: "Propiedad Intelectual y Consumidor", icono: "copyright",
+        resumen: "Registro de marcas ante INDECOPI, derechos de autor y defensa en procesos de protección al consumidor." }
+    ],
+
+    sedes: [
+      { id: "lima", ciudad: "Lima", distrito: "San Isidro", region: "Lima Metropolitana", principal: true,
+        direccion: "Av. Camino Real 456, Torre Real, piso 12", telefono: "+51 1 612 4500",
+        horario: "Lun–Vie 8:30–18:30 · Sáb 9:00–13:00" },
+      { id: "arequipa", ciudad: "Arequipa", distrito: "Cercado", region: "Arequipa", principal: false,
+        direccion: "Calle Mercaderes 212, of. 301", telefono: "+51 54 238 710",
+        horario: "Lun–Vie 9:00–18:00" },
+      { id: "trujillo", ciudad: "Trujillo", distrito: "Víctor Larco Herrera", region: "La Libertad", principal: false,
+        direccion: "Av. Larco 1120, of. 502", telefono: "+51 44 245 890",
+        horario: "Lun–Vie 9:00–18:00" },
+      { id: "cusco", ciudad: "Cusco", distrito: "Cusco", region: "Cusco", principal: false,
+        direccion: "Av. El Sol 580, of. 204", telefono: "+51 84 231 460",
+        horario: "Lun–Vie 9:00–17:30" },
+      { id: "piura", ciudad: "Piura", distrito: "Piura", region: "Piura", principal: false,
+        direccion: "Av. Grau 745, of. 603", telefono: "+51 73 327 905",
+        horario: "Lun–Vie 9:00–18:00" }
+    ],
+
+    abogados: [
+      { id: "ab01", nombre: "Mariana Quispe Valdivia", colegiatura: "CAL 41872", sedeId: "lima", especialidadId: "corporativo", email: "mquispe@oidoyley.pe", telefono: "+51 999 100 201" },
+      { id: "ab02", nombre: "Rodrigo Salazar Benavides", colegiatura: "CAL 39540", sedeId: "lima", especialidadId: "penal-economico", email: "rsalazar@oidoyley.pe", telefono: "+51 999 100 202" },
+      { id: "ab03", nombre: "Carolina Mendoza Paredes", colegiatura: "CAL 52311", sedeId: "lima", especialidadId: "tributario", email: "cmendoza@oidoyley.pe", telefono: "+51 999 100 203" },
+      { id: "ab04", nombre: "Andrea Cárdenas Lozano", colegiatura: "CAL 58904", sedeId: "lima", especialidadId: "pi-consumidor", email: "acardenas@oidoyley.pe", telefono: "+51 999 100 204" },
+      { id: "ab05", nombre: "Jorge Huamán Ríos", colegiatura: "CAL 44120", sedeId: "lima", especialidadId: "laboral", email: "jhuaman@oidoyley.pe", telefono: "+51 999 100 205" },
+      { id: "ab06", nombre: "Luis Fernando Zegarra Medina", colegiatura: "CAA 5217", sedeId: "arequipa", especialidadId: "civil-familia", email: "lzegarra@oidoyley.pe", telefono: "+51 999 100 206" },
+      { id: "ab07", nombre: "Patricia Delgado Cornejo", colegiatura: "CAA 6034", sedeId: "arequipa", especialidadId: "corporativo", email: "pdelgado@oidoyley.pe", telefono: "+51 999 100 207" },
+      { id: "ab08", nombre: "Miguel Ángel Távara Chávez", colegiatura: "CALL 7742", sedeId: "trujillo", especialidadId: "laboral", email: "mtavara@oidoyley.pe", telefono: "+51 999 100 208" },
+      { id: "ab09", nombre: "Sofía Rojas Vigo", colegiatura: "CALL 8120", sedeId: "trujillo", especialidadId: "tributario", email: "srojas@oidoyley.pe", telefono: "+51 999 100 209" },
+      { id: "ab10", nombre: "Valeria Condori Huamán", colegiatura: "CAC 3361", sedeId: "cusco", especialidadId: "civil-familia", email: "vcondori@oidoyley.pe", telefono: "+51 999 100 210" },
+      { id: "ab11", nombre: "Ernesto Villacorta Ugarte", colegiatura: "CAC 3498", sedeId: "cusco", especialidadId: "laboral", email: "evillacorta@oidoyley.pe", telefono: "+51 999 100 211" },
+      { id: "ab12", nombre: "Daniela Chunga Neyra", colegiatura: "CAP 4415", sedeId: "piura", especialidadId: "corporativo", email: "dchunga@oidoyley.pe", telefono: "+51 999 100 212" },
+      { id: "ab13", nombre: "Héctor Palacios Adrianzén", colegiatura: "CAP 4789", sedeId: "piura", especialidadId: "civil-familia", email: "hpalacios@oidoyley.pe", telefono: "+51 999 100 213" }
+    ],
+
+    destacadas: ["corporativo", "laboral", "penal-economico", "tributario"],
+
+    guias: [
+      { id: "g-sac", especialidadId: "corporativo", titulo: "Cómo constituir una S.A.C. en el Perú", paginas: 8, actualizada: "2026-12-01",
+        resumen: "Ruta completa para formalizar una Sociedad Anónima Cerrada, desde la reserva de nombre hasta la legalización de libros.",
+        pasos: [
+          { t: "Reserva el nombre", d: "Solicita una búsqueda y reserva de denominación en SUNARP para confirmar que no exista otra sociedad con el mismo nombre. La reserva tiene vigencia limitada, por lo que conviene avanzar pronto." },
+          { t: "Redacta la minuta de constitución", d: "Incluye el pacto social y el estatuto: socios (mínimo dos, máximo veinte), capital, aportes, objeto social, administración y reglas de transferencia de acciones." },
+          { t: "Eleva a escritura pública", d: "Un notario revisa la minuta, verifica la identidad de los socios y formaliza la escritura pública. Si hay aportes en dinero, se acredita el depósito." },
+          { t: "Inscribe la sociedad", d: "El notario presenta el título en el Registro de Personas Jurídicas de SUNARP. Con la inscripción, la sociedad adquiere personería jurídica." },
+          { t: "Obtén el RUC", d: "Con la partida registral inscrita, tramita el RUC en SUNAT y elige el régimen tributario que corresponda a tu actividad." },
+          { t: "Legaliza libros y formaliza el negocio", d: "Legaliza el libro de actas y el registro de acciones ante notario, y tramita la licencia municipal de funcionamiento y el registro de trabajadores si los tendrás." }
+        ] },
+      { id: "g-despido", especialidadId: "laboral", titulo: "Qué hacer ante un despido arbitrario", paginas: 6, actualizada: "2026-11-24",
+        resumen: "Pasos prácticos para proteger tus derechos si te despidieron sin causa justa o sin respetar el procedimiento.",
+        pasos: [
+          { t: "Conserva tus pruebas", d: "Reúne contrato, boletas de pago, cartas, correos y mensajes relacionados con tu relación laboral y con el despido. Son la base de cualquier reclamo." },
+          { t: "Revisa el procedimiento", d: "Por regla general, el empleador debe enviarte una carta de imputación de falta grave y darte un plazo razonable para presentar descargos (mínimo seis días naturales) antes de despedirte." },
+          { t: "Exige tu liquidación", d: "Al cesar tu vínculo, el empleador debe pagar tus beneficios sociales dentro de las 48 horas siguientes. Revisa que incluya CTS, vacaciones y gratificaciones pendientes." },
+          { t: "Respeta el plazo para demandar", d: "La acción por despido arbitrario caduca a los treinta días naturales de ocurrido el despido. Este plazo es breve y no se suspende, por eso conviene asesorarte de inmediato." },
+          { t: "Elige tu pretensión", d: "Puedes pedir tu reposición en el puesto o una indemnización por despido arbitrario. Un abogado evaluará cuál conviene según tu caso." }
+        ] },
+      { id: "g-citacion", especialidadId: "penal-economico", titulo: "Primeros pasos ante una citación fiscal por delito económico", paginas: 7, actualizada: "2026-11-12",
+        resumen: "Cómo actuar con calma y proteger tu defensa cuando recibes una citación del Ministerio Público.",
+        pasos: [
+          { t: "No ignores la citación", d: "Lee con atención quién te cita, para qué diligencia y en qué fecha. Dejar de asistir puede generar consecuencias que se evitan fácilmente con asesoría." },
+          { t: "Contacta a un abogado antes de declarar", d: "Tienes derecho a ser asistido por un abogado de tu elección desde la primera diligencia. No declares sin haber revisado el caso con tu defensa." },
+          { t: "Solicita acceso a la carpeta fiscal", d: "Tu abogado puede pedir copias para conocer los hechos investigados, los documentos incorporados y las personas involucradas." },
+          { t: "Ordena la documentación", d: "Reúne contratos, comprobantes, estados financieros y comunicaciones relevantes. Una cronología clara de los hechos fortalece tu defensa." },
+          { t: "Evalúa medidas de prevención", d: "Si eres empresa, revisa tu modelo de prevención y tus controles internos. Un programa de cumplimiento bien aplicado puede ser un factor importante en tu estrategia." }
+        ] },
+      { id: "g-alimentos", especialidadId: "civil-familia", titulo: "Cómo tramitar una pensión de alimentos", paginas: 9, actualizada: "2026-11-30",
+        resumen: "Guía paso a paso para solicitar, fijar y exigir el cumplimiento de una pensión de alimentos.",
+        pasos: [
+          { t: "Reúne los documentos básicos", d: "Partida de nacimiento del menor, DNI de ambas partes y pruebas del vínculo y de los gastos: pensión escolar, salud, alimentación, vivienda y vestido." },
+          { t: "Intenta un acuerdo", d: "Puedes buscar un acuerdo en un centro de conciliación. Si se logra, el acta tiene mérito de título de ejecución." },
+          { t: "Presenta la demanda", d: "De no haber acuerdo, la demanda se presenta ante el Juzgado de Paz Letrado, acompañada de las pruebas de gastos e información sobre los ingresos del obligado." },
+          { t: "Participa en la audiencia", d: "El juez escucha a las partes, evalúa las necesidades del alimentista y las posibilidades del obligado, y puede fijar una pensión en el proceso." },
+          { t: "Exige el cumplimiento", d: "Si la pensión no se paga, se puede solicitar su ejecución, la retención por planilla y, en caso de deuda acumulada, la inscripción en el Registro de Deudores Alimentarios Morosos (REDAM)." }
+        ] },
+      { id: "g-sunat", especialidadId: "tributario", titulo: "Cómo responder a una fiscalización de SUNAT", paginas: 10, actualizada: "2026-12-07",
+        resumen: "Qué revisar, qué presentar y qué plazos cuidar cuando SUNAT inicia una fiscalización a tu empresa.",
+        pasos: [
+          { t: "Lee el requerimiento con detalle", d: "Identifica el periodo fiscalizado, los tributos involucrados y la documentación solicitada. Anota la fecha límite de respuesta y no dejes que venza; si lo necesitas, solicita una prórroga justificada." },
+          { t: "Designa un responsable", d: "Define quién coordinará con SUNAT: un representante de la empresa asesorado por su contador y su abogado tributarista." },
+          { t: "Ordena tu sustento", d: "Reúne libros contables, comprobantes de compra y venta, contratos, medios de pago y cualquier documento que respalde tus operaciones." },
+          { t: "Responde por escrito y con orden", d: "Presenta la información dentro del plazo, de forma ordenada y con una carta que detalle lo entregado. Guarda el cargo de recepción." },
+          { t: "Revisa los resultados y reclama", d: "Si recibes una resolución de determinación o multa con la que no estás de acuerdo, puedes presentar un reclamo dentro de los veinte días hábiles de notificada y luego apelar ante el Tribunal Fiscal." }
+        ] },
+      { id: "g-marca", especialidadId: "pi-consumidor", titulo: "Cómo registrar tu marca en INDECOPI", paginas: 7, actualizada: "2026-11-18",
+        resumen: "Protege el nombre y el logo de tu negocio siguiendo el procedimiento de registro de marcas.",
+        pasos: [
+          { t: "Haz una búsqueda de antecedentes", d: "Verifica que no exista un signo idéntico o muy parecido, fonética o gráficamente, registrado para productos o servicios similares." },
+          { t: "Define la clase", d: "Identifica la clase del Clasificador de Niza que corresponde a tus productos o servicios. Puedes registrar tu marca en una o varias clases." },
+          { t: "Presenta la solicitud", d: "Completa el formulario ante INDECOPI, adjunta el logo si corresponde y paga la tasa correspondiente. Quedará registrada la fecha de presentación." },
+          { t: "Publicación y posibles oposiciones", d: "Superado el examen de forma, la solicitud se publica en el diario oficial. Terceros tienen treinta días hábiles para presentar oposiciones." },
+          { t: "Examen de fondo y registro", d: "INDECOPI evalúa si el signo es registrable. Si todo está en orden, se otorga el certificado, con vigencia de diez años renovables." }
+        ] }
+    ],
+
+    articulos: [
+      { id: "a-teletrabajo", especialidadId: "laboral", autorId: "ab05", fecha: "2026-12-09", minutos: 5,
+        titulo: "Teletrabajo: obligaciones del empleador tras la Ley 31572",
+        resumen: "La nueva normativa fija reglas claras para quienes trabajan a distancia. Repasamos las obligaciones que más consultas generan.",
+        cuerpo: [
+          "El teletrabajo es la prestación de servicios subordinada con apoyo de medios digitales, sin presencia física del trabajador en el centro de labores. Desde la Ley 31572 es una modalidad voluntaria y reversible, y debe formalizarse por escrito.",
+          "El empleador debe proporcionar los equipos y herramientas necesarios o, si el trabajador usa los propios, compensar los costos de uso, conectividad y consumo de energía. Pactar esta compensación evita reclamos posteriores.",
+          "El trabajador mantiene todos sus derechos laborales, incluida la jornada máxima y el derecho a la desconexión digital: no está obligado a responder comunicaciones fuera de su horario. Las empresas deberían definir por política interna los canales y horarios de contacto.",
+          "Recomendación práctica: revisa que el contrato o la adenda detalle el lugar de trabajo, la jornada, los equipos entregados y la compensación pactada."
+        ] },
+      { id: "a-comprobantes", especialidadId: "tributario", autorId: "ab03", fecha: "2026-11-26", minutos: 4,
+        titulo: "Comprobantes electrónicos: errores frecuentes que generan observaciones",
+        resumen: "Los errores de emisión suelen descubrirse durante una fiscalización. Te contamos cuáles son los más comunes y cómo evitarlos.",
+        cuerpo: [
+          "La facturación electrónica es obligatoria para un número creciente de contribuyentes, y los errores de emisión suelen descubrirse recién durante una fiscalización.",
+          "Entre los más comunes están emitir comprobantes con datos incorrectos del adquirente (RUC o razón social), consignar un tipo de operación que no corresponde y no comunicar a tiempo las bajas o notas de crédito. Cada uno puede afectar el crédito fiscal de tu cliente y tu propia determinación del impuesto.",
+          "Para reducir el riesgo, valida el RUC del cliente antes de emitir, conserva la constancia de recepción de cada comprobante y concilia mensualmente tus ventas registradas con lo declarado.",
+          "Si ya recibiste una observación, no la ignores: una respuesta oportuna y documentada puede evitar la determinación de deuda o reducir su impacto."
+        ] },
+      { id: "a-pacto", especialidadId: "corporativo", autorId: "ab01", fecha: "2026-11-18", minutos: 6,
+        titulo: "Pacto de accionistas: cuándo conviene y qué debe incluir",
+        resumen: "Un acuerdo entre socios bien redactado previene conflictos y da certeza a la hora de crecer o de salir de la sociedad.",
+        cuerpo: [
+          "Un pacto de accionistas es un acuerdo privado entre socios que regula cómo se toman las decisiones y qué ocurre si alguno quiere salir. Complementa al estatuto, pero no reemplaza lo que la Ley General de Sociedades exige.",
+          "Conviene firmarlo cuando hay socios con aportes distintos, inversionistas que ingresan o proyectos de crecimiento. Anticipa conflictos antes de que existan.",
+          "Las cláusulas más usadas son: derecho de adquisición preferente, derecho de arrastre y de acompañamiento en ventas, reglas de nombramiento del directorio, materias que requieren mayoría reforzada y cláusulas de no competencia.",
+          "Un buen pacto es claro, proporcional y revisado por un abogado antes de firmarse; un texto ambiguo suele terminar en arbitraje o litigio."
+        ] },
+      { id: "a-compliance", especialidadId: "penal-economico", autorId: "ab02", fecha: "2026-11-05", minutos: 7,
+        titulo: "Compliance penal: el modelo de prevención de la Ley 30424",
+        resumen: "Las empresas pueden responder por ciertos delitos cometidos en su beneficio. Un modelo de prevención adecuado marca la diferencia.",
+        cuerpo: [
+          "La Ley 30424 permite sancionar a las personas jurídicas por ciertos delitos cometidos en su beneficio, como cohecho, lavado de activos o financiamiento del terrorismo. La empresa puede quedar eximida o atenuada si contaba con un modelo de prevención adecuado antes del hecho.",
+          "Un modelo de prevención suele incluir: designación de un encargado de prevención, identificación y evaluación de riesgos, procedimientos de denuncia y de debida diligencia con terceros, y capacitación periódica del personal.",
+          "No basta con tener documentos: el modelo debe aplicarse y auditarse. La autoridad evalúa si realmente formaba parte de la cultura de la empresa.",
+          "Si tu empresa contrata con el Estado o maneja flujos de dinero relevantes, implementar un programa de cumplimiento es una inversión de protección, no solo un trámite."
+        ] },
+      { id: "a-sucesion", especialidadId: "civil-familia", autorId: "ab06", fecha: "2026-10-22", minutos: 6,
+        titulo: "Sucesión intestada: cómo se reparte una herencia sin testamento",
+        resumen: "Quiénes heredan, en qué orden y cómo se tramita la sucesión cuando la persona fallecida no dejó testamento.",
+        cuerpo: [
+          "Cuando una persona fallece sin dejar testamento, la herencia se reparte según el orden sucesorio del Código Civil. Este trámite se conoce como sucesión intestada.",
+          "Los herederos del primer orden son los hijos y demás descendientes, con quienes concurre el cónyuge o conviviente reconocido. Si no hay descendientes, heredan los padres y ascendientes, también junto con el cónyuge. A falta de ellos, hereda solo el cónyuge, y recién después los parientes colaterales hasta el cuarto grado.",
+          "El trámite puede hacerse ante notario, si hay acuerdo entre los herederos, o en vía judicial cuando hay controversia. En ambos casos se inscribe la sucesión en SUNARP para poder disponer de los bienes.",
+          "Reunir con tiempo la partida de defunción, las partidas que acreditan el parentesco y los títulos de propiedad acelera el proceso."
+        ] },
+      { id: "a-reclamos", especialidadId: "pi-consumidor", autorId: "ab04", fecha: "2026-10-08", minutos: 4,
+        titulo: "Libro de Reclamaciones: derechos del consumidor y obligaciones del proveedor",
+        resumen: "Qué debe ocurrir cuando registras un reclamo y cómo acudir a INDECOPI si no recibes una respuesta satisfactoria.",
+        cuerpo: [
+          "El Código de Protección y Defensa del Consumidor (Ley 29571) obliga a los establecimientos físicos y virtuales a contar con un Libro de Reclamaciones y a atender los reclamos que se registren.",
+          "Al presentar un reclamo, el consumidor debe recibir una copia o constancia, y el proveedor está obligado a responder por escrito dentro del plazo legal. Conserva siempre tu hoja de reclamación.",
+          "Si la respuesta no te satisface o no obtienes ninguna, puedes acudir a INDECOPI para iniciar un procedimiento. Allí se evalúa si hubo infracción y, de ser así, se pueden ordenar medidas correctivas y multas.",
+          "Para las empresas, atender el Libro de Reclamaciones con rapidez no es solo una obligación: reduce el riesgo de sanciones y mejora la reputación."
+        ] }
+    ]
+  };
+
+  /* Íconos SVG (trazo, 24x24) */
+  const ICONS = {
+    building: '<path d="M4 21V7l8-4 8 4v14M9 21v-6h6v6M8 10h.01M12 10h.01M16 10h.01"/>',
+    briefcase: '<path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/>',
+    shield: '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
+    home: '<path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>',
+    coins: '<circle cx="12" cy="12" r="9"/><path d="M9 15l6-6M9.5 9.5h.01M14.5 14.5h.01"/>',
+    copyright: '<circle cx="12" cy="12" r="9"/><path d="M14.5 9.5a3.5 3.5 0 100 5"/>',
+    pin: '<path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+    phone: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>'
+  };
+  const icon = (name, attrs) =>
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ' + (attrs || "") + '>' + ICONS[name] + '</svg>';
+
+  /* Utilidades y consultas sobre los datos */
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const Data = {
+    especialidad: (id) => MOCK_DATA.especialidades.find((e) => e.id === id),
+    sede: (id) => MOCK_DATA.sedes.find((s) => s.id === id),
+    abogado: (id) => MOCK_DATA.abogados.find((a) => a.id === id),
+    abogadosDeSede: (sedeId) => MOCK_DATA.abogados.filter((a) => a.sedeId === sedeId),
+    especialidadesDeSede: (sedeId) => [...new Set(Data.abogadosDeSede(sedeId).map((a) => a.especialidadId))],
+    sedeOfrece: (sedeId, espId) => !espId || Data.especialidadesDeSede(sedeId).includes(espId),
+    abogadosDeEspecialidad: (espId) => MOCK_DATA.abogados.filter((a) => a.especialidadId === espId),
+    iniciales: (nombre) => { const p = nombre.split(" "); return (p[0][0] + (p[1] ? p[1][0] : "")).toUpperCase(); }
+  };
+
+  /* =======================================================
+     State — estado de UI persistido en localStorage
+     ======================================================= */
+  const State = (function () {
+    const KEY = "oidoyley.estado.v1";
+    const defaults = { servicio: "", sedeId: "lima" };
+    let data = Object.assign({}, defaults);
+    try { Object.assign(data, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) { /* sin storage */ }
+    // Validar contra los datos vigentes
+    if (data.servicio && !Data.especialidad(data.servicio)) data.servicio = "";
+    if (!Data.sede(data.sedeId)) data.sedeId = "lima";
+
+    return {
+      get: (k) => data[k],
+      set: (k, v) => { data[k] = v; try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { /* ignorar */ } }
+    };
+  })();
+
+  /* =======================================================
+     Modal — utilitario reutilizable
+     ======================================================= */
+  const Modal = (function () {
+    const dlg = $("#modal");
+    function open(titulo, html) {
+      $("#modalTitle").textContent = titulo;
+      $("#modalBody").innerHTML = html;
+      if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+    }
+    function close() { if (dlg.open) dlg.close(); }
+    $("#modalClose").addEventListener("click", close);
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) close(); });
+    return { open, close };
+  })();
+
+  /* =======================================================
+     Renderers — Vista Inicio
+     ======================================================= */
+  const Renderers = {
+    inicio: {
+      stats() {
+        const items = [
+          [MOCK_DATA.sedes.length, "Sedes en el Perú"],
+          [MOCK_DATA.abogados.length, "Abogados colegiados"],
+          [MOCK_DATA.especialidades.length, "Especialidades"]
+        ];
+        $("#heroStats").innerHTML = items.map((i) => '<div class="stat"><strong>' + i[0] + "</strong><span>" + i[1] + "</span></div>").join("");
+      },
+
+      serviceSelect() {
+        const opts = ['<option value="">Todos los servicios</option>']
+          .concat(MOCK_DATA.especialidades.map((e) => '<option value="' + e.id + '">' + esc(e.nombre) + "</option>"));
+        const sel = $("#serviceFilter");
+        sel.innerHTML = opts.join("");
+        sel.value = State.get("servicio");
+      },
+
+      chips() {
+        const serv = State.get("servicio");
+        const sel = State.get("sedeId");
+        $("#sedeChips").innerHTML = MOCK_DATA.sedes.map((s) => {
+          const ok = Data.sedeOfrece(s.id, serv);
+          return '<button type="button" class="chip" data-sede="' + s.id + '" aria-pressed="' + (s.id === sel && ok) + '"' + (ok ? "" : " disabled") + ">" + esc(s.ciudad) + "</button>";
+        }).join("");
+      },
+
+      status() {
+        const serv = State.get("servicio");
+        const el = $("#sedesStatus");
+        if (!serv) {
+          el.innerHTML = "Mostrando <strong>las " + MOCK_DATA.sedes.length + " sedes</strong> del estudio.";
+          return;
+        }
+        const n = MOCK_DATA.sedes.filter((s) => Data.sedeOfrece(s.id, serv)).length;
+        el.innerHTML = "<strong>" + n + (n === 1 ? " sede ofrece" : " sedes ofrecen") + "</strong> " + esc(Data.especialidad(serv).nombre) + ".";
+      },
+
+      panel() {
+        const serv = State.get("servicio");
+        let sede = Data.sede(State.get("sedeId"));
+        const panel = $("#sedePanel");
+
+        if (!Data.sedeOfrece(sede.id, serv)) {
+          panel.innerHTML = '<p class="empty-note">La sede seleccionada no ofrece este servicio. Elige una de las sedes habilitadas.</p>';
+          return;
+        }
+
+        const abogados = Data.abogadosDeSede(sede.id);
+        const espIds = Data.especialidadesDeSede(sede.id);
+        const mostrados = serv ? abogados.filter((a) => a.especialidadId === serv) : abogados;
+
+        panel.innerHTML =
+          '<div class="sede-panel-head"><h3>' + esc(sede.ciudad) + "</h3>" + (sede.principal ? '<span class="badge">Sede principal</span>' : "") + "</div>" +
+          '<p class="sede-region">' + esc(sede.distrito) + " · " + esc(sede.region) + ", Perú</p>" +
+          '<div class="sede-info">' +
+            '<div class="info-item">' + icon("pin") + "<div><b>Dirección</b>" + esc(sede.direccion) + "</div></div>" +
+            '<div class="info-item">' + icon("phone") + '<div><b>Teléfono</b>' + esc(sede.telefono) + "</div></div>" +
+            '<div class="info-item">' + icon("clock") + "<div><b>Horario</b>" + esc(sede.horario) + "</div></div>" +
+          "</div>" +
+          '<h4 class="panel-sub">Servicios en esta sede</h4>' +
+          '<div class="tags">' + espIds.map((id) => '<span class="tag' + (id === serv ? " is-match" : "") + '">' + esc(Data.especialidad(id).nombre) + "</span>").join("") + "</div>" +
+          '<h4 class="panel-sub">Abogados disponibles (' + mostrados.length + ")</h4>" +
+          '<ul class="lawyer-list">' + mostrados.map((a) =>
+            '<li class="lawyer">' +
+              '<span class="avatar" aria-hidden="true">' + Data.iniciales(a.nombre) + "</span>" +
+              '<div><div class="lawyer-name">' + esc(a.nombre) + '</div><div class="lawyer-meta">' + esc(Data.especialidad(a.especialidadId).nombre) + " · " + esc(a.colegiatura) + '</div><div class="lawyer-contact">' + esc(a.email) + " · " + esc(a.telefono) + "</div></div>" +
+              '<div class="lawyer-actions">' +
+                '<a class="btn btn-gold btn-sm" href="#expedientes?abogado=' + a.id + "&sede=" + sede.id + "&esp=" + a.especialidadId + '">Abrir expediente</a>' +
+              "</div></li>").join("") + "</ul>";
+      },
+
+      featured() {
+        $("#featuredCards").innerHTML = MOCK_DATA.destacadas.map((id) => {
+          const e = Data.especialidad(id);
+          const n = Data.abogadosDeEspecialidad(id).length;
+          return '<a class="spec-card" href="#especialidades?esp=' + e.id + '">' +
+            '<span class="spec-icon">' + icon(e.icono) + "</span>" +
+            "<h3>" + esc(e.nombre) + "</h3>" +
+            '<span class="spec-count">' + n + (n === 1 ? " abogado" : " abogados") + "</span>" +
+            "<p>" + esc(e.resumen) + "</p>" +
+            '<span class="spec-link">Ver abogados ' + icon("arrow") + "</span></a>";
+        }).join("");
+      },
+
+      refreshSedes() { this.chips(); this.status(); this.panel(); },
+
+      all() {
+        this.stats();
+        this.serviceSelect();
+        this.chips();
+        this.status();
+        this.panel();
+        this.featured();
+      }
+    }
+  };
+
+  /* =======================================================
+     Events — Vista Inicio
+     ======================================================= */
+  const Events = {
+    selectSede(id) {
+      if (!Data.sedeOfrece(id, State.get("servicio"))) return;
+      State.set("sedeId", id);
+      Renderers.inicio.refreshSedes();
+    },
+
+    bind() {
+      // Filtro de servicio
+      $("#serviceFilter").addEventListener("change", (e) => {
+        State.set("servicio", e.target.value);
+        // Si la sede actual deja de ser válida, saltar a la primera que sí ofrezca el servicio
+        if (!Data.sedeOfrece(State.get("sedeId"), e.target.value)) {
+          const first = MOCK_DATA.sedes.find((s) => Data.sedeOfrece(s.id, e.target.value));
+          if (first) State.set("sedeId", first.id);
+        }
+        Renderers.inicio.refreshSedes();
+      });
+
+      // Chips de sedes
+      $("#sedeChips").addEventListener("click", (e) => {
+        const c = e.target.closest(".chip");
+        if (c) Events.selectSede(c.dataset.sede);
+      });
+
+      // Scroll interno (botones con data-scroll)
+      document.addEventListener("click", (e) => {
+        const b = e.target.closest("[data-scroll]");
+        if (b) {
+          const t = document.getElementById(b.dataset.scroll);
+          if (t) t.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+        // Enlace "Ver sede Lima" del bloque de contacto
+        const o = e.target.closest("[data-open-sede]");
+        if (o) {
+          e.preventDefault();
+          State.set("servicio", "");
+          $("#serviceFilter").value = "";
+          State.set("sedeId", o.dataset.openSede);
+          Renderers.inicio.refreshSedes();
+          $("#sedes").scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+
+      // Menú móvil
+      const toggle = $("#navToggle");
+      const nav = $("#mainNav");
+      toggle.addEventListener("click", () => {
+        const open = nav.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      nav.addEventListener("click", (e) => {
+        if (e.target.closest("a")) { nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded", "false"); }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("is-open")) {
+          nav.classList.remove("is-open"); toggle.setAttribute("aria-expanded", "false"); toggle.focus();
+        }
+      });
+    }
+  };
+
+  /* =======================================================
+     Router — hash: #vista?param=valor
+     ======================================================= */
+  const Router = (function () {
+    const VIEWS = ["inicio", "expedientes", "especialidades", "guias"];
+    let first = true;
+
+    function parse() {
+      const raw = location.hash.replace(/^#/, "");
+      const parts = raw.split("?");
+      const view = VIEWS.includes(parts[0]) ? parts[0] : "inicio";
+      const params = Object.fromEntries(new URLSearchParams(parts[1] || ""));
+      return { view, params };
+    }
+
+    function render() {
+      const route = parse();
+      $$(".view").forEach((v) => {
+        const active = v.dataset.view === route.view;
+        v.hidden = !active;
+        if (active) { v.classList.remove("view-enter"); void v.offsetWidth; v.classList.add("view-enter"); }
+      });
+      $$("[data-nav]").forEach((a) => {
+        if (a.dataset.nav === route.view) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      });
+      const titles = { inicio: "Inicio", expedientes: "Expedientes y abogados", especialidades: "Especialidades", guias: "Guías y artículos" };
+      document.title = titles[route.view] + " | Oído & Ley";
+      window.scrollTo(0, 0);
+      if (!first) $("#view-" + route.view).focus({ preventScroll: true });
+      first = false;
+      window.dispatchEvent(new CustomEvent("route:change", { detail: route }));
+    }
+
+    function init() {
+      window.addEventListener("hashchange", render);
+      render();
+    }
+    return { init, parse };
+  })();
+
+  /* =======================================================
+     Expedientes — Vista #expedientes
+     ======================================================= */
+  const Expedientes = (function () {
+    const KEY = "oidoyley.expedientes.v1";
+    const ANIO = 2026;
+    const ESTADOS = {
+      asignado: { label: "Asignado", paso: 2 },
+      evaluacion: { label: "En evaluación", paso: 3 },
+      seguimiento: { label: "En seguimiento", paso: 4 }
+    };
+    const PASOS = ["Registro", "Emparejamiento", "Evaluación", "Seguimiento"];
+    const URGENCIAS = { normal: "Normal", prioritaria: "Prioritaria", urgente: "Urgente" };
+    const DOC_TIPOS = {
+      DNI: { label: "DNI", re: /^\d{8}$/, max: 8, ph: "8 dígitos", msg: "El DNI debe tener 8 dígitos." },
+      RUC: { label: "RUC", re: /^(10|15|17|20)\d{9}$/, max: 11, ph: "11 dígitos", msg: "El RUC debe tener 11 dígitos y empezar con 10, 15, 17 o 20." },
+      CE: { label: "Carné de extranjería", re: /^[A-Za-z0-9]{9,12}$/, max: 12, ph: "9 a 12 caracteres", msg: "El carné de extranjería debe tener entre 9 y 12 caracteres." }
+    };
+    const ORDER = ["nombre", "doc", "email", "telefono", "sede", "esp", "abogado", "resumen", "consent"];
+
+    let items = load();
+    let form, ids = {};
+
+    /* ---------- Persistencia ---------- */
+    function seeds() {
+      return [
+        { codigo: "OL-2026-0138", fecha: "2026-12-03T10:05:00", ejemplo: true, estado: "seguimiento",
+          cliente: { nombre: "Transportes Andinos del Norte S.A.C.", docTipo: "RUC", doc: "20512345678", email: "gerencia@andinosnorte.pe", telefono: "987654321" },
+          sedeId: "trujillo", especialidadId: "laboral", abogadoId: "ab08", asignacion: "auto", remoto: false, urgencia: "prioritaria",
+          resumen: "Se requiere asesoría por una fiscalización de SUNAFIL a la empresa y la regularización de beneficios sociales de 14 trabajadores." },
+        { codigo: "OL-2026-0141", fecha: "2026-12-10T15:20:00", ejemplo: true, estado: "evaluacion",
+          cliente: { nombre: "Luciana Paredes Huamán", docTipo: "DNI", doc: "45871236", email: "lparedes@ejemplo.pe", telefono: "955123456" },
+          sedeId: "lima", especialidadId: "corporativo", abogadoId: "ab01", asignacion: "elegido", remoto: false, urgencia: "normal",
+          resumen: "Deseo constituir una sociedad anónima cerrada con dos socios y redactar un pacto de accionistas." }
+      ];
+    }
+    function load() {
+      try {
+        const raw = localStorage.getItem(KEY);
+        if (raw) { const parsed = JSON.parse(raw); if (Array.isArray(parsed)) return parsed; }
+      } catch (e) { /* sin storage */ }
+      const s = seeds(); save(s); return s;
+    }
+    function save(list) { try { localStorage.setItem(KEY, JSON.stringify(list)); } catch (e) { /* ignorar */ } }
+
+    function nextCode() {
+      const max = items.reduce((m, it) => {
+        const n = /^OL-\d{4}-(\d+)$/.exec(it.codigo);
+        return n ? Math.max(m, parseInt(n[1], 10)) : m;
+      }, 0);
+      return "OL-" + ANIO + "-" + String(max + 1).padStart(4, "0");
+    }
+    const carga = (abogadoId) => items.filter((it) => it.abogadoId === abogadoId).length;
+
+    /* ---------- Emparejamiento ---------- */
+    function abogadosPosibles(sedeId, espId) {
+      return MOCK_DATA.abogados.filter((a) => (!espId || a.especialidadId === espId) && (!sedeId || a.sedeId === sedeId));
+    }
+    function autoAsignar(sedeId, espId) {
+      if (!espId) return null;
+      const todos = MOCK_DATA.abogados.filter((a) => a.especialidadId === espId);
+      if (!todos.length) return null;
+      const locales = sedeId ? todos.filter((a) => a.sedeId === sedeId) : [];
+      const pool = locales.length ? locales : todos;
+      const elegido = pool.slice().sort((x, y) => carga(x.id) - carga(y.id))[0];
+      return { abogado: elegido, remoto: !!sedeId && !locales.length };
+    }
+
+    /* ---------- Utilidades ---------- */
+    const fmtFecha = (iso) => new Date(iso).toLocaleDateString("es-PE", { day: "numeric", month: "short", year: "numeric" });
+    const fmtTel = (raw) => {
+      const d = String(raw).replace(/\D/g, "").slice(-9);
+      return d.length === 9 ? "+51 " + d.slice(0, 3) + " " + d.slice(3, 6) + " " + d.slice(6) : raw;
+    };
+    const cortar = (s, n) => (s.length > n ? s.slice(0, n).trimEnd() + "…" : s);
+    const el = (name) => ids[name];
+
+    /* ---------- Selects del formulario ---------- */
+    function fillStaticSelects() {
+      el("sede").innerHTML = '<option value="">Selecciona una ciudad</option>' +
+        MOCK_DATA.sedes.map((s) => '<option value="' + s.id + '">' + esc(s.ciudad) + " · " + esc(s.distrito) + "</option>").join("");
+      el("esp").innerHTML = '<option value="">Selecciona una especialidad</option>' +
+        MOCK_DATA.especialidades.map((e) => '<option value="' + e.id + '">' + esc(e.nombre) + "</option>").join("");
+    }
+
+    function fillAbogados() {
+      const sedeId = el("sede").value, espId = el("esp").value, actual = el("abogado").value;
+      const lista = abogadosPosibles(sedeId, espId);
+      let opciones = '<option value="">Autoasignar (recomendado)</option>';
+      opciones += lista.map((a) => {
+        const sede = Data.sede(a.sedeId).ciudad;
+        return '<option value="' + a.id + '">' + esc(a.nombre) + " — " + esc(Data.especialidad(a.especialidadId).nombre) + " · " + esc(sede) + "</option>";
+      }).join("");
+      el("abogado").innerHTML = opciones;
+      el("abogado").value = lista.some((a) => a.id === actual) ? actual : "";
+
+      const h = $("#hint-abogado");
+      if (!espId) h.textContent = "Elige primero una especialidad para ver los abogados disponibles, o déjalo en autoasignar.";
+      else if (!lista.length) h.textContent = "No hay abogados de esta especialidad en la sede elegida. Te asignaremos uno de otra sede con atención remota.";
+      else h.textContent = lista.length + (lista.length === 1 ? " abogado disponible" : " abogados disponibles") + " con los criterios elegidos.";
+    }
+
+    /* ---------- Panel lateral ---------- */
+    function renderAsignacion() {
+      const card = $("#assignCard");
+      const sedeId = el("sede").value, espId = el("esp").value, abId = el("abogado").value;
+      let res = null, modo = "auto";
+      if (abId) { res = { abogado: Data.abogado(abId), remoto: false }; modo = "elegido"; }
+      else res = autoAsignar(sedeId, espId);
+
+      if (!res) {
+        card.innerHTML = '<span class="eyebrow light">Tu abogado</span><h2>Abogado asignado</h2>' +
+          '<p class="assign-empty">Elige una especialidad (y una ciudad) y aquí verás qué abogado atenderá tu caso. Puedes cambiarlo antes de enviar.</p>';
+        return;
+      }
+      const a = res.abogado, s = Data.sede(a.sedeId);
+      card.innerHTML =
+        '<span class="eyebrow light">Tu abogado</span>' +
+        '<div><span class="tag-assign">' + (modo === "elegido" ? "Elegido por ti" : "Autoasignado") + "</span></div>" +
+        '<div class="assign-lawyer"><span class="avatar" aria-hidden="true">' + Data.iniciales(a.nombre) + "</span>" +
+          "<div><strong>" + esc(a.nombre) + "</strong><span>" + esc(Data.especialidad(a.especialidadId).nombre) + "</span></div></div>" +
+        '<dl class="assign-list">' +
+          "<div><dt>Colegiatura</dt><dd>" + esc(a.colegiatura) + "</dd></div>" +
+          "<div><dt>Sede</dt><dd>" + esc(s.ciudad) + "</dd></div>" +
+          "<div><dt>Correo</dt><dd>" + esc(a.email) + "</dd></div>" +
+          "<div><dt>Teléfono</dt><dd>" + esc(a.telefono) + "</dd></div>" +
+        "</dl>" +
+        (res.remoto ? '<p class="assign-note">No tenemos abogados de esta especialidad en ' + esc(Data.sede(sedeId).ciudad) + ". Tu caso se atenderá de forma remota desde la sede de " + esc(s.ciudad) + ".</p>"
+          : (!sedeId ? '<p class="assign-note">Selecciona tu ciudad para afinar la asignación.</p>' : ""));
+    }
+
+    /* ---------- Validación ---------- */
+    function read() {
+      return {
+        nombre: el("nombre").value.trim().replace(/\s+/g, " "),
+        docTipo: el("docTipo").value,
+        doc: el("doc").value.trim(),
+        email: el("email").value.trim(),
+        telefono: el("telefono").value.replace(/[\s-]/g, ""),
+        sede: el("sede").value,
+        esp: el("esp").value,
+        abogado: el("abogado").value,
+        urgencia: (form.querySelector('input[name="urgencia"]:checked') || {}).value || "normal",
+        resumen: el("resumen").value.trim(),
+        consent: el("consent").checked
+      };
+    }
+    function validate(v) {
+      const e = {};
+      if (!/^\p{L}[\p{L}'.-]+(\s\p{L}[\p{L}'.-]*)+$/u.test(v.nombre) || v.nombre.length < 5) e.nombre = "Ingresa tu nombre completo (nombre y apellido).";
+      const tipo = DOC_TIPOS[v.docTipo];
+      if (!v.doc) e.doc = "Ingresa tu número de documento.";
+      else if (!tipo.re.test(v.doc)) e.doc = tipo.msg;
+      if (!v.email) e.email = "Ingresa tu correo electrónico.";
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email)) e.email = "El correo no tiene un formato válido.";
+      if (!v.telefono) e.telefono = "Ingresa tu número de celular.";
+      else if (!/^(\+?51)?9\d{8}$/.test(v.telefono)) e.telefono = "Ingresa un celular peruano válido: 9 dígitos que empiecen con 9.";
+      if (!v.sede) e.sede = "Selecciona la ciudad donde quieres ser atendido.";
+      if (!v.esp) e.esp = "Selecciona la especialidad de tu caso.";
+      if (v.abogado && !abogadosPosibles(v.sede, v.esp).some((a) => a.id === v.abogado)) e.abogado = "El abogado elegido no coincide con la ciudad o especialidad. Elige otro o usa autoasignar.";
+      if (v.resumen.length < 30) e.resumen = "Cuéntanos un poco más: el resumen debe tener al menos 30 caracteres.";
+      else if (v.resumen.length > 600) e.resumen = "El resumen no puede superar los 600 caracteres.";
+      if (!v.consent) e.consent = "Debes autorizar el tratamiento de tus datos para continuar.";
+      return e;
+    }
+    function showErrors(errs) {
+      ORDER.forEach((k) => {
+        const p = $("#err-" + k), input = el(k);
+        if (!p) return;
+        if (errs[k]) { p.textContent = errs[k]; p.hidden = false; if (input) input.setAttribute("aria-invalid", "true"); }
+        else { p.hidden = true; p.textContent = ""; if (input) input.removeAttribute("aria-invalid"); }
+      });
+    }
+
+    /* ---------- Alta de expediente ---------- */
+    function crear(v) {
+      let res, asignacion;
+      if (v.abogado) { res = { abogado: Data.abogado(v.abogado), remoto: false }; asignacion = "elegido"; }
+      else { res = autoAsignar(v.sede, v.esp); asignacion = "auto"; }
+      const rec = {
+        codigo: nextCode(), fecha: new Date().toISOString(), ejemplo: false, estado: "asignado",
+        cliente: { nombre: v.nombre, docTipo: v.docTipo, doc: v.doc, email: v.email, telefono: v.telefono },
+        sedeId: v.sede, especialidadId: v.esp, abogadoId: res.abogado.id, asignacion: asignacion, remoto: res.remoto,
+        urgencia: v.urgencia, resumen: v.resumen
+      };
+      items.unshift(rec);
+      save(items);
+      return rec;
+    }
+
+    function resetForm() {
+      form.reset();
+      showErrors({});
+      fillAbogados();
+      updateDoc();
+      updateCounter();
+      renderAsignacion();
+      $("#prefillNote").hidden = true;
+    }
+
+    function updateDoc() {
+      const t = DOC_TIPOS[el("docTipo").value];
+      el("doc").maxLength = t.max;
+      el("doc").placeholder = t.ph;
+      el("doc").inputMode = el("docTipo").value === "CE" ? "text" : "numeric";
+    }
+    function updateCounter() {
+      const n = el("resumen").value.length, c = $("#count-resumen");
+      c.textContent = n + " / 600";
+      c.classList.toggle("is-bad", n > 0 && n < 30);
+    }
+
+    /* ---------- Lista ---------- */
+    function renderLista() {
+      const grid = $("#expGrid");
+      $("#expListTitle").textContent = "Mis expedientes registrados (" + items.length + ")";
+      if (!items.length) {
+        grid.innerHTML = '<div class="exp-empty" style="grid-column:1/-1"><strong>Aún no tienes expedientes</strong>Completa el formulario de arriba y tu primer expediente aparecerá aquí.</div>';
+        return;
+      }
+      const orden = items.slice().sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+      grid.innerHTML = orden.map((it) => {
+        const ab = Data.abogado(it.abogadoId), sede = Data.sede(it.sedeId), st = ESTADOS[it.estado] || ESTADOS.asignado;
+        const pasos = PASOS.map((p, i) => '<li class="' + (i + 1 <= st.paso ? "done" : "") + '">' + p + "</li>").join("");
+        return '<article class="exp-card" data-code="' + esc(it.codigo) + '">' +
+          '<div class="exp-top"><span class="exp-code">' + esc(it.codigo) + "</span>" +
+            "<span>" + (it.ejemplo ? '<span class="pill pill-demo">Ejemplo</span> ' : "") + '<span class="pill est-' + it.estado + '">' + st.label + "</span></span></div>" +
+          "<h3>" + esc(Data.especialidad(it.especialidadId).nombre) + " · " + esc(sede.ciudad) + "</h3>" +
+          '<p class="exp-resumen">' + esc(cortar(it.resumen, 130)) + "</p>" +
+          '<div class="exp-meta"><span>Abogado: <b>' + esc(ab.nombre) + "</b></span><span>Abierto el " + fmtFecha(it.fecha) +
+            ' · <span class="pill urg-' + it.urgencia + '">' + URGENCIAS[it.urgencia] + "</span></span></div>" +
+          '<ol class="mini-steps" aria-label="Progreso: ' + st.label + '">' + pasos + "</ol>" +
+          '<div class="exp-actions"><button type="button" class="btn btn-ghost btn-sm" data-action="detalle" data-code="' + esc(it.codigo) + '">Ver detalle</button>' +
+          '<button type="button" class="btn btn-danger-ghost btn-sm" data-action="eliminar" data-code="' + esc(it.codigo) + '">Eliminar</button></div></article>';
+      }).join("");
+    }
+
+    /* ---------- Modales ---------- */
+    function detalleHtml(it) {
+      const ab = Data.abogado(it.abogadoId), sede = Data.sede(it.sedeId), st = ESTADOS[it.estado] || ESTADOS.asignado;
+      return '<div class="detail-grid">' +
+        '<div><b>Estado</b><span class="pill est-' + it.estado + '">' + st.label + "</span></div>" +
+        '<div><b>Fecha de apertura</b>' + fmtFecha(it.fecha) + "</div>" +
+        '<div><b>Especialidad</b>' + esc(Data.especialidad(it.especialidadId).nombre) + "</div>" +
+        '<div><b>Urgencia</b><span class="pill urg-' + it.urgencia + '">' + URGENCIAS[it.urgencia] + "</span></div>" +
+        '<div><b>Sede</b>' + esc(sede.ciudad) + " · " + esc(sede.direccion) + "</div>" +
+        '<div><b>Asignación</b>' + (it.asignacion === "elegido" ? "Abogado elegido por el cliente" : "Autoasignado") + (it.remoto ? " (atención remota)" : "") + "</div>" +
+        '<div class="full"><b>Abogado</b>' + esc(ab.nombre) + " · " + esc(ab.colegiatura) + "<br>" + esc(ab.email) + " · " + esc(ab.telefono) + "</div>" +
+        '<div><b>Cliente</b>' + esc(it.cliente.nombre) + "</div>" +
+        '<div><b>Documento</b>' + esc(it.cliente.docTipo) + " " + esc(it.cliente.doc) + "</div>" +
+        '<div><b>Correo</b>' + esc(it.cliente.email) + "</div>" +
+        '<div><b>Celular</b>' + esc(fmtTel(it.cliente.telefono)) + "</div>" +
+        "</div><b style=\"display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-soft);margin-bottom:6px\">Resumen del caso</b>" +
+        '<div class="detail-box">' + esc(it.resumen) + "</div>" +
+        '<div class="modal-actions"><button type="button" class="btn btn-navy" data-action="cerrar">Cerrar</button></div>';
+    }
+    function abrirDetalle(code) {
+      const it = items.find((x) => x.codigo === code);
+      if (it) Modal.open("Expediente " + it.codigo, detalleHtml(it));
+    }
+    function confirmarEliminar(code) {
+      Modal.open("Eliminar expediente",
+        "<p>¿Seguro que quieres eliminar el expediente <strong>" + esc(code) + "</strong>? Esta acción no se puede deshacer.</p>" +
+        '<div class="modal-actions"><button type="button" class="btn btn-ghost" data-action="cerrar">Cancelar</button>' +
+        '<button type="button" class="btn btn-danger" data-action="confirmar-eliminar" data-code="' + esc(code) + '">Sí, eliminar</button></div>');
+    }
+    function exito(rec) {
+      const ab = Data.abogado(rec.abogadoId);
+      Modal.open("¡Expediente registrado!",
+        '<div class="success-code"><small>Tu código de expediente</small><strong>' + esc(rec.codigo) + "</strong></div>" +
+        "<p>Gracias, <strong>" + esc(rec.cliente.nombre.split(" ")[0]) + "</strong>. Asignamos tu caso a <strong>" + esc(ab.nombre) + "</strong> (" + esc(ab.colegiatura) + "), de la sede " + esc(Data.sede(ab.sedeId).ciudad) +
+        ". Te contactará en un máximo de 24 horas hábiles." + (rec.remoto ? " Como no hay abogados de esta especialidad en tu ciudad, la atención será remota." : "") + "</p>" +
+        '<p class="hint">Guarda este código: lo necesitarás para el seguimiento.</p>' +
+        '<div class="modal-actions"><button type="button" class="btn btn-ghost" data-action="cerrar">Cerrar</button>' +
+        '<button type="button" class="btn btn-gold" data-action="ver-lista" data-code="' + esc(rec.codigo) + '">Ver mis expedientes</button></div>');
+    }
+    function irALista(code) {
+      Modal.close();
+      const t = $("#exp-lista");
+      t.scrollIntoView({ behavior: "smooth", block: "start" });
+      const card = code && $('.exp-card[data-code="' + code + '"]');
+      if (card) { card.classList.add("is-new"); setTimeout(() => card.classList.remove("is-new"), 2600); }
+    }
+
+    /* ---------- Precarga desde enlaces profundos ---------- */
+    function aplicarParametros(p) {
+      if (!p || !(p.abogado || p.sede || p.esp)) return;
+      const ab = p.abogado ? Data.abogado(p.abogado) : null;
+      const sedeId = (p.sede && Data.sede(p.sede)) ? p.sede : (ab ? ab.sedeId : "");
+      const espId = (p.esp && Data.especialidad(p.esp)) ? p.esp : (ab ? ab.especialidadId : "");
+      if (sedeId) el("sede").value = sedeId;
+      if (espId) el("esp").value = espId;
+      fillAbogados();
+      if (ab && abogadosPosibles(el("sede").value, el("esp").value).some((a) => a.id === ab.id)) el("abogado").value = ab.id;
+      renderAsignacion();
+
+      const partes = [];
+      if (ab) partes.push("abogado " + ab.nombre);
+      if (el("esp").value) partes.push(Data.especialidad(el("esp").value).nombre);
+      if (el("sede").value) partes.push("sede " + Data.sede(el("sede").value).ciudad);
+      const note = $("#prefillNote");
+      note.textContent = "Formulario prellenado con: " + partes.join(" · ") + ". Puedes modificarlo antes de enviar.";
+      note.hidden = false;
+      setTimeout(() => $("#exp-formulario").scrollIntoView({ behavior: "smooth", block: "start" }), 60);
+    }
+
+    /* ---------- Inicialización ---------- */
+    function init() {
+      form = $("#expForm");
+      ["nombre", "docTipo", "doc", "email", "telefono", "sede", "esp", "abogado", "resumen", "consent"].forEach((k) => { ids[k] = $("#f-" + k); });
+
+      fillStaticSelects();
+      fillAbogados();
+      updateDoc();
+      renderAsignacion();
+      renderLista();
+
+      el("sede").addEventListener("change", () => { fillAbogados(); renderAsignacion(); });
+      el("esp").addEventListener("change", () => { fillAbogados(); renderAsignacion(); });
+      el("abogado").addEventListener("change", renderAsignacion);
+      el("docTipo").addEventListener("change", () => { el("doc").value = ""; updateDoc(); });
+      el("resumen").addEventListener("input", updateCounter);
+      el("doc").addEventListener("input", () => {
+        if (el("docTipo").value !== "CE") el("doc").value = el("doc").value.replace(/\D/g, "");
+      });
+      // Quitar el error de un campo apenas el usuario lo corrige
+      ORDER.forEach((k) => {
+        const input = el(k);
+        if (!input) return;
+        const ev = (input.tagName === "SELECT" || input.type === "checkbox") ? "change" : "input";
+        input.addEventListener(ev, () => {
+          const p = $("#err-" + k);
+          if (p && !p.hidden) { p.hidden = true; input.removeAttribute("aria-invalid"); }
+        });
+      });
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const v = read(), errs = validate(v);
+        showErrors(errs);
+        const primero = ORDER.find((k) => errs[k]);
+        if (primero) { el(primero).focus(); return; }
+        const rec = crear(v);
+        resetForm();
+        renderLista();
+        exito(rec);
+      });
+      $("#expReset").addEventListener("click", resetForm);
+
+      $("#expGrid").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-action]");
+        if (!b) return;
+        if (b.dataset.action === "detalle") abrirDetalle(b.dataset.code);
+        if (b.dataset.action === "eliminar") confirmarEliminar(b.dataset.code);
+      });
+      $("#modalBody").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-action]");
+        if (!b) return;
+        const a = b.dataset.action;
+        if (a === "cerrar") Modal.close();
+        if (a === "ver-lista") irALista(b.dataset.code);
+        if (a === "confirmar-eliminar") {
+          items = items.filter((it) => it.codigo !== b.dataset.code);
+          save(items);
+          renderLista();
+          Modal.close();
+        }
+      });
+
+      window.addEventListener("route:change", (ev) => {
+        if (ev.detail.view === "expedientes") aplicarParametros(ev.detail.params);
+      });
+    }
+
+    return { init };
+  })();
+
+  /* =======================================================
+     Especialidades — Vista #especialidades
+     ======================================================= */
+  const Especialidades = (function () {
+    const filtros = { esp: "", sede: "" };
+
+    function fillSelects() {
+      $("#espFilterEsp").innerHTML = '<option value="">Todas las materias</option>' +
+        MOCK_DATA.especialidades.map((e) => '<option value="' + e.id + '">' + esc(e.nombre) + "</option>").join("");
+      $("#espFilterSede").innerHTML = '<option value="">Todas las ciudades</option>' +
+        MOCK_DATA.sedes.map((s) => '<option value="' + s.id + '">' + esc(s.ciudad) + "</option>").join("");
+    }
+
+    function lawyerHtml(a, sedeFiltro) {
+      const sede = Data.sede(a.sedeId);
+      return '<li class="lawyer">' +
+        '<span class="avatar" aria-hidden="true">' + Data.iniciales(a.nombre) + "</span>" +
+        '<div><div class="lawyer-name">' + esc(a.nombre) + "</div>" +
+          '<div class="lawyer-meta">' + esc(a.colegiatura) + " · Sede " + esc(sede.ciudad) + "</div>" +
+          '<div class="lawyer-contact">' + esc(a.email) + " · " + esc(a.telefono) + "</div></div>" +
+        '<div class="lawyer-actions"><a class="btn btn-gold btn-sm" href="#expedientes?abogado=' + a.id + "&sede=" + a.sedeId + "&esp=" + a.especialidadId + '">Abrir expediente</a></div>' +
+        "</li>";
+    }
+
+    function render() {
+      const list = $("#espList");
+      const especialidades = MOCK_DATA.especialidades.filter((e) => !filtros.esp || e.id === filtros.esp);
+      let totalAbogados = 0, totalAreas = 0;
+
+      const cards = especialidades.map((e) => {
+        const abogados = Data.abogadosDeEspecialidad(e.id).filter((a) => !filtros.sede || a.sedeId === filtros.sede);
+        if (!abogados.length) return "";
+        totalAbogados += abogados.length; totalAreas++;
+        const ciudades = [...new Set(abogados.map((a) => Data.sede(a.sedeId).ciudad))];
+        const cta = "#expedientes?esp=" + e.id + (filtros.sede ? "&sede=" + filtros.sede : "");
+        return '<article class="esp-card" id="esp-' + e.id + '" aria-labelledby="esp-t-' + e.id + '">' +
+          '<div class="esp-info">' +
+            '<span class="spec-icon">' + icon(e.icono) + "</span>" +
+            '<h3 id="esp-t-' + e.id + '">' + esc(e.nombre) + "</h3>" +
+            "<p>" + esc(e.resumen) + "</p>" +
+            '<div class="esp-tags"><span class="tag is-match">' + abogados.length + (abogados.length === 1 ? " abogado" : " abogados") + "</span>" +
+              ciudades.map((c) => '<span class="tag">' + esc(c) + "</span>").join("") + "</div>" +
+            '<a class="btn btn-navy btn-sm" href="' + cta + '">Abrir expediente en esta área</a>' +
+          "</div>" +
+          '<div class="esp-lawyers"><h4 class="panel-sub">Abogados asignados (' + abogados.length + ")</h4>" +
+            '<ul class="lawyer-list">' + abogados.map((a) => lawyerHtml(a)).join("") + "</ul></div>" +
+          "</article>";
+      }).join("");
+
+      list.innerHTML = cards || '<p class="empty-note" style="background:var(--white)">No hay abogados para esta combinación de materia y ciudad. Prueba con otra ciudad o limpia los filtros.</p>';
+
+      const status = $("#espStatus");
+      if (!cards) status.textContent = "Sin resultados con los filtros elegidos.";
+      else status.innerHTML = "Mostrando <strong>" + totalAreas + (totalAreas === 1 ? " especialidad" : " especialidades") + "</strong> y <strong>" +
+        totalAbogados + (totalAbogados === 1 ? " abogado" : " abogados") + "</strong>" + (filtros.sede ? " en " + esc(Data.sede(filtros.sede).ciudad) : "") + ".";
+    }
+
+    function aplicarParametros(p) {
+      if (!p || !(p.esp || p.sede)) return;
+      filtros.esp = (p.esp && Data.especialidad(p.esp)) ? p.esp : "";
+      filtros.sede = (p.sede && Data.sede(p.sede)) ? p.sede : "";
+      $("#espFilterEsp").value = filtros.esp;
+      $("#espFilterSede").value = filtros.sede;
+      render();
+      if (filtros.esp) {
+        setTimeout(() => {
+          const c = $("#esp-" + filtros.esp);
+          if (c) { c.scrollIntoView({ behavior: "smooth", block: "start" }); c.classList.add("is-focus"); setTimeout(() => c.classList.remove("is-focus"), 2600); }
+        }, 80);
+      }
+    }
+
+    function init() {
+      fillSelects();
+      render();
+      $("#espFilterEsp").addEventListener("change", (e) => { filtros.esp = e.target.value; render(); });
+      $("#espFilterSede").addEventListener("change", (e) => { filtros.sede = e.target.value; render(); });
+      $("#espClear").addEventListener("click", () => {
+        filtros.esp = ""; filtros.sede = "";
+        $("#espFilterEsp").value = ""; $("#espFilterSede").value = "";
+        render();
+      });
+      window.addEventListener("route:change", (ev) => {
+        if (ev.detail.view === "especialidades") aplicarParametros(ev.detail.params);
+      });
+    }
+    return { init };
+  })();
+
+  /* =======================================================
+     Guías y artículos — Vista #guias
+     ======================================================= */
+  const Guias = (function () {
+    let cat = "";
+    let toastTimer = null;
+
+    const fmtLarga = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es-PE", { day: "numeric", month: "long", year: "numeric" });
+    const fmtCorta = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("es-PE", { day: "numeric", month: "short", year: "numeric" });
+    const nombreCat = (id) => Data.especialidad(id).nombre;
+
+    function toast(msg) {
+      const t = $("#toast");
+      t.textContent = msg;
+      t.classList.add("is-show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove("is-show"), 3200);
+    }
+
+    function renderChips() {
+      const todas = '<button type="button" class="chip" data-cat="" aria-pressed="' + (cat === "") + '">Todas</button>';
+      $("#catChips").innerHTML = todas + MOCK_DATA.especialidades.map((e) => {
+        const n = MOCK_DATA.guias.filter((g) => g.especialidadId === e.id).length + MOCK_DATA.articulos.filter((a) => a.especialidadId === e.id).length;
+        return '<button type="button" class="chip" data-cat="' + e.id + '" aria-pressed="' + (cat === e.id) + '">' + esc(e.nombre) + " (" + n + ")</button>";
+      }).join("");
+    }
+
+    function guiaCard(g) {
+      return '<article class="guia-card">' +
+        '<div class="guia-top"><span class="spec-icon">' + icon(Data.especialidad(g.especialidadId).icono) + '</span><span class="badge">' + esc(nombreCat(g.especialidadId)) + "</span></div>" +
+        "<h3>" + esc(g.titulo) + "</h3><p>" + esc(g.resumen) + "</p>" +
+        '<div class="meta-row"><span>' + g.pasos.length + " pasos</span><span>PDF · " + g.paginas + " págs.</span><span>Actualizada " + fmtCorta(g.actualizada) + "</span></div>" +
+        '<div class="card-actions">' +
+          '<button type="button" class="btn btn-navy btn-sm" data-action="leer-guia" data-id="' + g.id + '">Leer guía</button>' +
+          '<button type="button" class="btn btn-ghost btn-sm" data-action="descargar" data-id="' + g.id + '">Descargar PDF</button>' +
+        "</div></article>";
+    }
+
+    function artCard(a) {
+      const ab = Data.abogado(a.autorId);
+      return '<article class="art-card">' +
+        '<div class="cat-line"><span class="badge">' + esc(nombreCat(a.especialidadId)) + '</span><span class="meta-row"><span>' + fmtCorta(a.fecha) + "</span><span>" + a.minutos + " min de lectura</span></span></div>" +
+        "<h3>" + esc(a.titulo) + "</h3><p>" + esc(a.resumen) + "</p>" +
+        '<div class="art-author"><span class="avatar" aria-hidden="true">' + Data.iniciales(ab.nombre) + "</span><div><b>" + esc(ab.nombre) + "</b><span>" + esc(ab.colegiatura) + " · Sede " + esc(Data.sede(ab.sedeId).ciudad) + "</span></div></div>" +
+        '<div class="card-actions"><button type="button" class="btn btn-navy btn-sm" data-action="leer-art" data-id="' + a.id + '">Leer artículo</button></div>' +
+        "</article>";
+    }
+
+    function render() {
+      renderChips();
+      const guias = MOCK_DATA.guias.filter((g) => !cat || g.especialidadId === cat);
+      const arts = MOCK_DATA.articulos.filter((a) => !cat || a.especialidadId === cat).sort((x, y) => y.fecha.localeCompare(x.fecha));
+      const vacio = (txt) => '<p class="empty-note" style="grid-column:1/-1">' + txt + "</p>";
+
+      $("#guiasGrid").innerHTML = guias.length ? guias.map(guiaCard).join("") : vacio("Aún no hay guías publicadas en esta categoría. Pronto sumaremos nuevas.");
+      $("#artGrid").innerHTML = arts.length ? arts.map(artCard).join("") : vacio("Aún no hay artículos publicados en esta categoría.");
+      $("#guiasCount").textContent = guias.length + (guias.length === 1 ? " guía" : " guías");
+      $("#artCount").textContent = arts.length + (arts.length === 1 ? " artículo" : " artículos");
+      $("#guiasStatus").innerHTML = "Mostrando <strong>" + guias.length + (guias.length === 1 ? " guía" : " guías") + "</strong> y <strong>" +
+        arts.length + (arts.length === 1 ? " artículo" : " artículos") + "</strong>" + (cat ? " de " + esc(nombreCat(cat)) : "") + ".";
+    }
+
+    const AVISO = '<p class="disclaimer">Contenido orientativo de demostración. No constituye asesoría legal ni reemplaza la consulta con un abogado sobre tu caso concreto.</p>';
+
+    function abrirGuia(id) {
+      const g = MOCK_DATA.guias.find((x) => x.id === id);
+      if (!g) return;
+      Modal.open(g.titulo,
+        '<div class="reader-meta"><span class="badge">' + esc(nombreCat(g.especialidadId)) + "</span><span>" + g.pasos.length + " pasos</span><span>Actualizada el " + fmtLarga(g.actualizada) + "</span></div>" +
+        '<p class="reader-lead">' + esc(g.resumen) + "</p>" +
+        '<ol class="guide-steps">' + g.pasos.map((p) => "<li><h3>" + esc(p.t) + "</h3><p>" + esc(p.d) + "</p></li>").join("") + "</ol>" +
+        AVISO +
+        '<div class="modal-actions">' +
+          '<button type="button" class="btn btn-ghost" data-action="descargar" data-id="' + g.id + '">Descargar PDF</button>' +
+          '<a class="btn btn-gold" href="#expedientes?esp=' + g.especialidadId + '">Consultar con un especialista</a></div>');
+    }
+
+    function abrirArticulo(id) {
+      const a = MOCK_DATA.articulos.find((x) => x.id === id);
+      if (!a) return;
+      const ab = Data.abogado(a.autorId);
+      Modal.open(a.titulo,
+        '<div class="reader-meta"><span class="badge">' + esc(nombreCat(a.especialidadId)) + "</span><span>" + fmtLarga(a.fecha) + "</span><span>" + a.minutos + " min de lectura</span></div>" +
+        '<div class="article-body">' + a.cuerpo.map((p) => "<p>" + esc(p) + "</p>").join("") + "</div>" +
+        '<div class="reader-author"><span class="avatar" aria-hidden="true">' + Data.iniciales(ab.nombre) + "</span><div><b>" + esc(ab.nombre) + "</b><span>" + esc(ab.colegiatura) + " · " + esc(nombreCat(ab.especialidadId)) + " · Sede " + esc(Data.sede(ab.sedeId).ciudad) + "</span></div></div>" +
+        AVISO +
+        '<div class="modal-actions"><button type="button" class="btn btn-ghost" data-action="cerrar">Cerrar</button>' +
+          '<a class="btn btn-gold" href="#expedientes?abogado=' + ab.id + "&sede=" + ab.sedeId + "&esp=" + ab.especialidadId + '">Consultar con ' + esc(ab.nombre.split(" ")[0]) + "</a></div>");
+    }
+
+    function descargar(id) {
+      const g = MOCK_DATA.guias.find((x) => x.id === id);
+      if (g) toast("Descarga simulada: «" + g.titulo + "» (PDF, " + g.paginas + " págs.)");
+    }
+
+    function aplicarParametros(p) {
+      if (!p) return;
+      if (p.cat !== undefined) { cat = Data.especialidad(p.cat) ? p.cat : ""; render(); }
+      if (p.guia) abrirGuia(p.guia);
+      else if (p.articulo) abrirArticulo(p.articulo);
+    }
+
+    function init() {
+      render();
+      $("#catChips").addEventListener("click", (e) => {
+        const b = e.target.closest(".chip");
+        if (!b) return;
+        cat = b.dataset.cat;
+        render();
+        const activo = $('#catChips .chip[aria-pressed="true"]');
+        if (activo) activo.focus();
+      });
+      $("#view-guias").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-action]");
+        if (!b) return;
+        if (b.dataset.action === "leer-guia") abrirGuia(b.dataset.id);
+        if (b.dataset.action === "leer-art") abrirArticulo(b.dataset.id);
+        if (b.dataset.action === "descargar") descargar(b.dataset.id);
+      });
+      $("#modalBody").addEventListener("click", (e) => {
+        const d = e.target.closest('[data-action="descargar"]');
+        if (d) descargar(d.dataset.id);
+        // Los enlaces internos del lector cierran el modal antes de navegar
+        if (e.target.closest('a[href^="#"]')) Modal.close();
+      });
+      window.addEventListener("route:change", (ev) => {
+        if (ev.detail.view === "guias") aplicarParametros(ev.detail.params);
+      });
+    }
+    return { init };
+  })();
+
+  /* =======================================================
+     Arranque
+     ======================================================= */
+  document.addEventListener("DOMContentLoaded", function () {
+    Renderers.inicio.all();
+    Events.bind();
+    Expedientes.init();
+    Especialidades.init();
+    Guias.init();
+    Router.init();
+  });
+
+  // Exposición mínima para las siguientes vistas
+  window.OyL = { MOCK_DATA, Data, State, Router, Modal, Renderers, Events, helpers: { $, $$, esc, icon } };
+})();
+</script>
+</body>
+</html>
